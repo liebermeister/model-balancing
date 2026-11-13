@@ -4,8 +4,13 @@
 %   - writes the JSON problem file with the Matlab code
 %   - runs model balancing
 %   - saves the optimum, enzyme levels, and scores (file *_matlab.json)
+%   - saves the results as SBtab files (folder sbtab/[CASE]/data: balanced model and states, options)
 % The Python scripts compare_json.py and compare_objective.py use these files.
 % Output directory: environment variable MB_COMPARISON_OUT (default: folder 'results' next to this file)
+%
+% Equilibrium constants in all output files are given for the standard concentration of the tool
+% (option keq_standard_concentration in model-balancing_Config.tsv; field 'standard_concentration'
+% in the JSON files)
 %
 % To run everything, see run_comparison.sh
 
@@ -76,7 +81,6 @@ for it = 1:length(cases)
   o.enzyme_score_alpha = c.alpha;
   o.use_kinetic_data = c.use_kinetic_data;
   o.save_results = 0; o.save_graphics = 0; o.show_graphics = 0;
-  o.keq_standard_concentration = '1 mM'; % as in python-sbtab-to-json (the data files declare their own convention)
 
   [network,q_info,data,c_init,~,~,conc_min,conc_max] = mb_load_and_convert_model_and_data(o,c.files,file_options);
   [bounds,prior] = mb_model_and_data(c.name,network,data,q_info,c_init,o,conc_min,conc_max);
@@ -86,7 +90,11 @@ for it = 1:length(cases)
   pre = mb_prepare_posterior(prior,data,o,q_info);
   pp  = mb_make_pp(network);
   V   = data.V.mean;
-  opt = mb_estimation(network,q_info,bounds,data,prior,pre,pp,V,o);
+  tic; opt = mb_estimation(network,q_info,bounds,data,prior,pre,pp,V,o); calculation_time = toc;
+
+  % results as SBtab files (no .mat files)
+  filenames = mb_filenames(c.name,c.name,'',fullfile(outdir,'sbtab'));
+  mb_save_results(network,data,bounds,opt,filenames,o,struct('calculation_time',calculation_time),[]);
 
   [nr,nm,~,KM_i,KA_i,KI_i] = network_numbers(network);
   ns = size(V,2);
@@ -99,7 +107,8 @@ for it = 1:length(cases)
                   'alpha',c.alpha,'X',{num2cell_matrix(opt.X)},'E',{num2cell_matrix(opt.E)},'V',{num2cell_matrix(V)}, ...
                   'lnEmean',{num2cell_matrix(pre.lnE.mean)},'lnEstd',{num2cell_matrix(pre.lnE.std)}, ...
                   'Xmean',{num2cell_matrix(pre.X.mean)},'Xstd',{num2cell_matrix(pre.X.std)}, ...
-                  'lnKeq',{num2cell(log(r.Keq(:)))},'lnKcatf',{num2cell(log(r.Kcatf(:)))},'lnKcatr',{num2cell(log(r.Kcatr(:)))}, ...
+                  'standard_concentration',o.keq_standard_concentration, ...
+                  'lnKeq',{num2cell(standard_concentration_convert(log(r.Keq(:)),'ln Keq',network,'1 mM',o.keq_standard_concentration))},'lnKcatf',{num2cell(log(r.Kcatf(:)))},'lnKcatr',{num2cell(log(r.Kcatr(:)))}, ...
                   'lnKM',{num2cell(full(log(r.KM(KM_i))))},'lnKA',{num2cell(full(log(r.KA(KA_i))))},'lnKI',{num2cell(full(log(r.KI(KI_i))))});
   mb_save_json_file(result,fullfile(outdir,[c.name '_matlab.json']));
 

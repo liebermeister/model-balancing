@@ -228,7 +228,7 @@ end
 % Save model and data to SBtab files (in result directory)
 
 if mb_options.save_results,
-  save_kinetic_and_state_data(network, kinetic_data, state_data, filenames.kinetic_data, filenames.state_data);
+  save_kinetic_and_state_data(network, kinetic_data, state_data, filenames.kinetic_data, filenames.state_data, 0, mb_options.keq_standard_concentration);
 end
 
 % Please uncomment to show data

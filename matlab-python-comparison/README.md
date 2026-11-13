@@ -1,7 +1,7 @@
 # Matlab-Python comparison for model balancing
 
-Permanent test that the Matlab version, the converter `python-sbtab-to-json`, and the Python
-version of model balancing describe the same problem. Nothing in the Python package is changed.
+Permanent test that the Matlab version and the Python version of model balancing (its SBtab-to-JSON
+converter `model_balancing.sbtab_to_json` and its solver) describe the same problem. Nothing in the Python package is changed.
 
     MB_PYTHON_SRC=/path/to/python-package/src ./run_comparison.sh /path/to/python
 
@@ -13,9 +13,11 @@ Toolbox and others) are not in the folder that contains this repository.
 
 ## Steps
 
-1. `matlab_side.m` runs ten cases. For each, it writes the JSON problem (`*_problem.json`) and the
-   optimum found by Matlab (`*_matlab.json`).
-2. `compare_json.py` runs the converter on the same SBtab files, writes `*_python.json`, and compares
+1. `matlab_side.m` runs ten cases. For each, it writes the JSON problem (`*_problem.json`), the
+   optimum found by Matlab (`*_matlab.json`), and the results as SBtab files (`sbtab/[CASE]/data`).
+   Equilibrium constants are given for the standard concentration in `model-balancing_Config.tsv`
+   (option `keq_standard_concentration`; field `standard_concentration` in the JSON files).
+2. `compare_json.py` runs the converter of the Python package on the same SBtab files, writes `*_python.json`, and compares
    all numbers with the Matlab JSON (tolerance 1e-8, shape ignored).
 3. `compare_objective.py` evaluates the Python objective at the Matlab optimum and compares the
    preposterior distributions, enzyme levels, reverse kcat values, the objective, and the term with
@@ -47,8 +49,9 @@ states, and missing metabolite and enzyme data.
 - `PASS (expected failure ...)`: an issue was fixed, so remove it from `KNOWN_ISSUES` and from the
   expected checks
 
-Current state (2026-11-08): all 10 cases identical in `compare_json.py`; in `compare_objective.py`, 70
-checks with 36 passed, 34 known issues, 0 failed.
+Current state (2026-11-13; Python package on branch `wolfram-corrections`, commit af7324b1; Keq in 1 M,
+prior table and Config file of the Python package): all 10 cases identical in `compare_json.py`; in
+`compare_objective.py`, 70 checks with 70 passed, 0 known issues, 0 failed.
 
 The comparison uses the point found by Matlab, so it does not show differences in the constraints.
 In particular, Python has no Wegscheider conditions: on `test_model_cycle`, the solver of the Python

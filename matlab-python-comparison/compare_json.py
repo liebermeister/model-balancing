@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Compare JSON files from the Matlab exporter with those from python-sbtab-to-json.
+"""Compare JSON files from the Matlab exporter with those from the converter of the Python package.
 
-usage: compare_json.py RESULT_DIR
+usage: compare_json.py RESULT_DIR PATH_TO_PYTHON_PACKAGE_SRC
+The converter is model_balancing.sbtab_to_json (gitlab.com/eladnoor/model-balancing); it takes its
+defaults (prior table, standard concentration) from the data files of the package.
 Differences in array shape (Matlab flattens matrices with one column and vectors with one
 element) are ignored; numbers must agree within tolerance. Exit code 1 if anything differs.
 """
@@ -10,10 +12,6 @@ import os
 import sys
 
 import numpy as np
-
-here = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, os.path.join(here, "..", "python-sbtab-to-json"))
-import sbtab_to_json  # noqa: E402
 
 TOLERANCE = 1e-8
 
@@ -52,7 +50,10 @@ def walk(a, b, path, out):
         out.append(f"{path}: {str(a)[:50]} vs {str(b)[:50]}")
 
 
-def main(result_dir):
+def main(result_dir, python_src):
+    sys.path.insert(0, python_src)
+    from model_balancing import sbtab_to_json
+
     manifest = json.load(open(os.path.join(result_dir, "manifest.json")))
     failed = 0
     for case in manifest:
@@ -73,4 +74,4 @@ def main(result_dir):
 
 
 if __name__ == "__main__":
-    sys.exit(main(sys.argv[1]))
+    sys.exit(main(sys.argv[1], sys.argv[2]))
