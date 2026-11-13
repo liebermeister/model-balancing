@@ -10,7 +10,7 @@ function [shift_all, shift_ind] = mb_keq_standard_concentration_shift(network, q
 % shift_ind  one value per independent equilibrium constant (vector q; mapped with q_info.M_qall_to_q)
 %
 % Water is not counted in the sums of stoichiometric coefficients (see standard_concentration_convert).
-% Without the field quantities.Keq.standard_concentration, 1 mM is assumed (shift zero).
+% Without the field quantities.Keq.standard_concentration, an error is raised.
 
 nr      = length(network.actions);
 nKeqind = length(q_info.q.index.Keq);
@@ -19,7 +19,7 @@ shift_all = zeros(nr,1);
 shift_ind = zeros(nKeqind,1);
 
 if ~isfield(mb_options.quantities.Keq, 'standard_concentration')
-  return
+  error('mb_options.quantities.Keq.standard_concentration is missing (standard concentration of the Keq prior)');
 end
 
 if standard_concentration_in_mM(mb_options.quantities.Keq.standard_concentration) == 1
