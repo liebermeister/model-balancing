@@ -44,3 +44,12 @@ For running model balancing on this example, please see the demo scripts
 
 * `escherichia-coli_ccm_state_data_COPY_FOR_INFO.tsv`: state data used in model balancing runs for this model
   (results folder `escherichia-coli_noor_2016/no_kinetic_data_balanced`).
+
+
+## Provenance (reconstructed 2026-11-14)
+
+* Kinetic data `escherichia-coli_ccm_kinetic_data/escherichia-coli_noor_2016_kinetic_data_modified.tsv`: identical to
+  `e_coli_noor_2016_kinetic_data_modified.tsv` of the STM package (unbalanced data of Noor et al. 2016, with the
+  substrate kcat of the two aconitase reactions set to 19.6 and 71 1/s).
+* `escherichia-coli_example_reference_state.mat`: recomputed on 2026-11-13 from the repaired ECM model.
+* Full history of all versions: the README of the model collection folder `escherichia-coli-noor-2016` (local model collection of the author).
