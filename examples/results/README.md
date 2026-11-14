@@ -49,3 +49,8 @@ E. coli model with experimental data: `[KINETIC]_data_[KINETIC_DATA_SET]_alpha[A
   `Kcatf`, `Kcatr` (kinetic constants), or `Kappmaxf`, `Kappmaxr` (maximal apparent catalytic rates, compared to kcat values).
 
 Note: `mb_graphics` writes the graphics as EPS files; in this directory, they were converted to PDF to save space.
+
+Recomputed on 2026-11-13/14 (after the standard concentration changes): `escherichia-coli_noor_2016`,
+`escherichia-coli_artificial` and the three toy models. The toy models were run with the settings of the current
+script for artificial data (4 metabolic states per model; the earlier results of `double_branch_model_artificial`
+and `three_chain_model_artificial`, from 2021, had 6 states). The JSON problem files in `../json` were updated accordingly.

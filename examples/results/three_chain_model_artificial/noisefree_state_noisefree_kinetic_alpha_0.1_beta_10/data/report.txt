@@ -14,7 +14,9 @@ Fitted (TOTAL):      40
 Enzyme strgcy alpha: 0.100000
 c/KM stringency beta:10.000000
 Used bounds (1=yes): 1
+Used pseudo (1=yes): 0
+Used crsscov (1=yes): 0
 Initial values type: polytope center
-Geom. std errors:    c:1.003 e:1.030 Keq:1.020 Kcatf:1.037 Kcatr:1.057 KM:1.013
-Corr. on log scale:  c:1.000 e:1.000 Keq:1.000 Kcatf:1.000 Kcatr:1.000 KM:1.000
-Calculation time:    17.8 s
+Geom. std errors:    c:1.470 e:2.186 Keq:1.459 Kcatf:5.339 Kcatr:1.912 KM:8.515
+Corr. on log scale:  c:0.981 e:0.387 Keq:1.000 Kcatf:0.233 Kcatr:0.876 KM:0.208
+Calculation time:    0.7 s

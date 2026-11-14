@@ -1,20 +1,22 @@
-Metabolic states:    6
+Metabolic states:    4
 Metabolites:         7
 Reactions:           5
 KM values:           11
 KA values:           0
 KI values:           0
 Data (kinetic):      31
-Data (metabolite):   42
-Data (enzyme):       30
-Fitted (metabolite): 42
-Fitted (enzyme):     30
+Data (metabolite):   28
+Data (enzyme):       20
+Fitted (metabolite): 28
+Fitted (enzyme):     20
 Fitted (kinetic):    21
-Fitted (TOTAL):      93
+Fitted (TOTAL):      69
 Enzyme strgcy alpha: 1.000000
 c/KM stringency beta:0.000000
 Used bounds (1=yes): 1
+Used pseudo (1=yes): 0
+Used crsscov (1=yes): 0
 Initial values type: polytope center
-Geom. std errors:    c:1.205 e:1.160 Keq:1.072 Kcatf:21.565 Kcatr:21.816 KM:59.945
-Corr. on log scale:  c:0.997 e:0.968 Keq:1.000 Kcatf:0.813 Kcatr:0.584 KM:0.442
-Calculation time:    127.9 s
+Geom. std errors:    c:1.071 e:1.156 Keq:1.107 Kcatf:7.329 Kcatr:5.916 KM:10.994
+Corr. on log scale:  c:1.000 e:0.960 Keq:0.998 Kcatf:0.811 Kcatr:0.850 KM:0.532
+Calculation time:    3.9 s

@@ -1,35 +1,35 @@
-!!!SBtab SBtabVersion='1.1' DocumentName='MB result' Document='MBresult' StringencyAlpha='0.000000.2' CalculationTime='57.529318 s'							
-							
-!!SBtab TableName='Metabolic fluxes' TableID='Flux' TableType='QuantityMatrix' Unit='mM/s'							
-!QuantityType	!Reaction	state_1	state_2	state_3	state_4	state_5	state_6
-rate of reaction	E1	0.011165132	0.0064850436	0.021660906	0.014655702	0.012287922	0.016428633
-rate of reaction	E2	0.011165132	0.0064850428	0.021660909	0.014655702	0.012287922	0.016428633
-rate of reaction	E3	0.011165132	0.0064850435	0.021660905	0.014655702	0.012287922	0.016428633
-rate of reaction	E4	-0.0014533437	-0.0018035081	-0.0013294477	-0.0025631472	-0.0032485132	-0.002918423
-rate of reaction	E5	0.012618475	0.0082885517	0.022990354	0.017218849	0.015536436	0.019347056
-							
-!!SBtab TableName='Metabolite concentrations' TableID='MetaboliteConcentration' TableType='QuantityMatrix' Unit='mM'							
-!QuantityType	!Compound	state_1	state_2	state_3	state_4	state_5	state_6
-concentration	X1	7.9200764	5.4178677	22.737146	8.4347178	8.7667038	12.756799
-concentration	S2	0.29038039	0.21578897	0.31419782	0.3122091	0.39216301	0.30244414
-concentration	X3	1.0745841	0.90594082	1.2767453	0.57420265	1.4565657	0.9387269
-concentration	S4	0.22040244	0.235567	0.081982302	0.071579007	0.13018181	0.14509467
-concentration	S5	0.022246822	0.025755965	0.010947898	0.01934938	0.012512734	0.010068998
-concentration	X6	0.70774263	0.59739211	0.46936322	1.0267348	1.2700547	0.86894917
-concentration	X7	0.013841587	0.016109516	0.0065370734	0.012016049	0.0077344151	0.0062249812
-							
-!!SBtab TableName='Enzyme concentrations' TableID='EnzymeConcentration' TableType='QuantityMatrix' Unit='mM'							
-!QuantityType	!Reaction	state_1	state_2	state_3	state_4	state_5	state_6
-concentration of enzyme	E1	0.00058217348	0.00042251508	0.00045926385	0.00078149336	0.0013016022	0.00046975421
-concentration of enzyme	E2	0.0023485938	0.0017916836	0.0013256515	0.0018097169	0.0010543098	0.0025324148
-concentration of enzyme	E3	0.00040281103	0.00032398517	0.00093464269	0.00075380632	0.00035602534	0.00059789168
-concentration of enzyme	E4	0.0005083066	0.00069112795	0.00056971626	0.00075987704	0.00088741436	0.00091761605
-concentration of enzyme	E5	0.00059042233	0.00059594272	0.00032366719	0.00072873396	0.00056010395	0.00074474528
-							
-!!SBtab TableName='Gibbs free energies of reaction' TableID='ReactionGibbsFreeEnergy' TableType='QuantityMatrix' Unit='kJ/mol'							
-!QuantityType	!Reaction	state_1	state_2	state_3	state_4	state_5	state_6
-Gibbs energy of reaction	E1	0.89547375	0.69019704	3.3143608	0.87185919	0.40234522	1.9761966
-Gibbs energy of reaction	E2	5.3294028	4.7412572	8.208295	6.5637912	7.3885999	6.0307104
-Gibbs energy of reaction	E3	6.2779375	5.3438227	5.779496	4.0155593	7.1441222	7.307632
-Gibbs energy of reaction	E4	9.6652342	8.8819485	10.404826	10.933462	12.541288	12.13909
-Gibbs energy of reaction	E5	0.03606177	0.023009028	0.13803707	0.040761097	0.05228772	0.051850818
+!!!SBtab DocumentName='MB result' Document='MBresult' StringencyAlpha='0.00' CalculationTime='2.484884 s' Date='2026-11-14' SBtabVersion='1.1'					
+					
+!!SBtab TableName='Metabolic fluxes' TableID='Flux' TableType='QuantityMatrix' Unit='mM/s'					
+!QuantityType	!Reaction	state_1	state_2	state_3	state_4
+rate of reaction	E1	0.043845148	0.047687617	0.06490226	0.046252291
+rate of reaction	E2	0.04384515	0.047687617	0.06490226	0.046252291
+rate of reaction	E3	0.043845147	0.047687617	0.06490226	0.046252291
+rate of reaction	E4	-0.0025174132	-0.0023224013	-0.001692652	-0.0033542344
+rate of reaction	E5	0.046362561	0.050010019	0.066594912	0.049606525
+					
+!!SBtab TableName='Metabolite concentrations' TableID='MetaboliteConcentration' TableType='QuantityMatrix' Unit='mM'					
+!QuantityType	!Compound	state_1	state_2	state_3	state_4
+concentration	X1	7.9263049	5.4216414	22.761492	8.4413978
+concentration	S2	0.058142458	0.099365971	0.15423737	0.19838406
+concentration	X3	1.0749245	0.90618909	1.2772039	0.57429565
+concentration	S4	0.40261209	0.18818509	0.16939445	0.084096528
+concentration	S5	0.022506427	0.026997759	0.011877953	0.021129779
+concentration	X6	0.70789272	0.59749391	0.46941479	1.027048
+concentration	X7	0.013833283	0.016105564	0.0065312586	0.012009748
+					
+!!SBtab TableName='Enzyme concentrations' TableID='EnzymeConcentration' TableType='QuantityMatrix' Unit='mM'					
+!QuantityType	!Reaction	state_1	state_2	state_3	state_4
+concentration of enzyme	E1	0.00067433408	0.0009762703	0.00098493093	0.0011183958
+concentration of enzyme	E2	0.0022210883	0.0012469256	0.0010565521	0.00088492943
+concentration of enzyme	E3	0.0010713588	0.00093912717	0.00063894747	0.00058644253
+concentration of enzyme	E4	0.00052240286	0.00051306385	0.00039640359	0.00063012146
+concentration of enzyme	E5	0.001375946	0.00064957297	0.00053234691	0.00038512921
+					
+!!SBtab TableName='Gibbs free energies of reaction' TableID='ReactionGibbsFreeEnergy' TableType='QuantityMatrix' Unit='kJ/mol' StandardConcentration='1M'					
+!QuantityType	!Reaction	state_1	state_2	state_3	state_4
+Gibbs energy of reaction	E1	-4.8841655	-2.61418	-5.0807135	-1.9977977
+Gibbs energy of reaction	E2	-3.8359719	-5.2980356	-6.4095416	-6.1640766
+Gibbs energy of reaction	E3	-3.7525996	-2.7446881	-5.609264	-3.0694436
+Gibbs energy of reaction	E4	9.6370974	8.7657406	10.203071	10.71611
+Gibbs energy of reaction	E5	-0.065351647	-0.13938736	-0.3414106	-0.25930851

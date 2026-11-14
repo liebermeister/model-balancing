@@ -1,40 +1,40 @@
-!!!SBtab SBtabVersion='1.1' Document='MBresult' DocumentName='MB result' CalculationTime='15.032021 s'				
+!!!SBtab Document='MBresult' DocumentName='MB result' CalculationTime='1.081270 s' Date='2026-11-14' SBtabVersion='1.1'				
 				
-!!SBtab TableID='Reaction' TableType='Reaction' TableName='Reaction'				
+!!SBtab TableID='Reaction' TableType='Reaction'				
 !ID	!ReactionFormula	!Name	!IsReversible	
 E1	X1 <=> S2	E1	True	
 E2	S2 <=> X3	E2	True	
 E3	X3 <=> X4	E3	True	
 				
-!!SBtab TableID='Compound' TableType='Compound' TableName='Compound'				
+!!SBtab TableID='Compound' TableType='Compound'				
 !ID	!Name	!IsConstant		
 X1	X1	True		
 S2	S2	False		
 X3	X3	False		
 X4	X4	True		
 				
-!!SBtab TableID='Parameter' TableType='Quantity' TableName='Parameter' StandardConcentration='mM'				
+!!SBtab TableID='Parameter' TableType='Quantity' StandardConcentration='1M'				
 !QuantityType	!Reaction	!Compound	!Mode	!Unit
-equilibrium constant	E1		0.052616735	dimensionless
-equilibrium constant	E2		22.666987	dimensionless
-equilibrium constant	E3		1.7590447	dimensionless
-catalytic rate constant geometric mean	E1		7.321239	1/s
-catalytic rate constant geometric mean	E2		21.289339	1/s
-catalytic rate constant geometric mean	E3		22.485805	1/s
-Michaelis constant	E1	X1	0.17061103	mM
-Michaelis constant	E1	S2	0.0077985286	mM
-Michaelis constant	E2	S2	1.0993357	mM
-Michaelis constant	E2	X3	0.048307175	mM
-Michaelis constant	E3	X3	0.16477072	mM
-Michaelis constant	E3	X4	3.3771206	mM
-substrate catalytic rate constant	E1		7.8549559	1/s
-substrate catalytic rate constant	E2		483.52442	1/s
-substrate catalytic rate constant	E3		6.5873936	1/s
-product catalytic rate constant	E1		6.8237864	1/s
-product catalytic rate constant	E2		0.93735899	1/s
-product catalytic rate constant	E3		76.754396	1/s
+equilibrium constant	E1		0.052572571	dimensionless
+equilibrium constant	E2		22.684841	dimensionless
+equilibrium constant	E3		1.7597466	dimensionless
+catalytic rate constant geometric mean	E1		7.3192032	1/s
+catalytic rate constant geometric mean	E2		21.28578	1/s
+catalytic rate constant geometric mean	E3		22.482683	1/s
+Michaelis constant	E1	X1	0.13325467	mM
+Michaelis constant	E1	S2	0.025383796	mM
+Michaelis constant	E2	S2	0.36257693	mM
+Michaelis constant	E2	X3	0.06765461	mM
+Michaelis constant	E3	X3	0.13079694	mM
+Michaelis constant	E3	X4	0.66284115	mM
+substrate catalytic rate constant	E1		3.8450885	1/s
+substrate catalytic rate constant	E2		234.69769	1/s
+substrate catalytic rate constant	E3		13.248517	1/s
+product catalytic rate constant	E1		13.93225	1/s
+product catalytic rate constant	E2		1.9305022	1/s
+product catalytic rate constant	E3		38.153028	1/s
 				
-!!SBtab TableID='ConcentrationConstraint' TableType='Quantity' TableName='Metabolite concentration constraints'				
+!!SBtab TableID='ConcentrationConstraint' TableType='Quantity' TableName='Metabolite concentration constraints' Unit='mM'				
 !QuantityType	!Compound	!Min	!Max	
 concentration	X1	1e-06	1000000	
 concentration	S2	1e-06	1000000	
