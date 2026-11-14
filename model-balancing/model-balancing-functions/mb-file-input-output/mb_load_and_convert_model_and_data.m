@@ -71,4 +71,6 @@ if length(file_options.constraint_sbtab_file),
   % bounds matched to the model metabolites by ID (column !Compound); the order of rows does not matter
   conc_min  = sbtab_table_get_values_by_id(constraint_sbtab.tables.ConcentrationConstraint,{'Compound','Compound:SBML:species:id'},network.metabolites,'Min');
   conc_max  = sbtab_table_get_values_by_id(constraint_sbtab.tables.ConcentrationConstraint,{'Compound','Compound:SBML:species:id'},network.metabolites,'Max');
+  f = sbtab_table_concentration_factor(constraint_sbtab.tables.ConcentrationConstraint, 'table ConcentrationConstraint');
+  conc_min = f * conc_min; conc_max = f * conc_max; % in mM
 end
