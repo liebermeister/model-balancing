@@ -1,4 +1,4 @@
-!!!SBtab DocumentName='MB result' Document='MBresult' StringencyAlpha='0.10' CalculationTime='3.886153 s' Date='2026-11-01' SBtabVersion='1.1'		
+!!!SBtab DocumentName='MB result' Document='MBresult' StringencyAlpha='0.10' CalculationTime='4.115464 s' Date='2026-11-14' SBtabVersion='1.1'		
 		
 !!SBtab TableName='Metabolic fluxes' TableID='Flux' TableType='QuantityMatrix' Unit='mM/s'		
 !QuantityType	!Reaction	S1
@@ -35,109 +35,109 @@ rate of reaction	PPC_R00345	-0.133
 		
 !!SBtab TableName='Metabolite concentrations' TableID='MetaboliteConcentration' TableType='QuantityMatrix' Unit='mM'		
 !QuantityType	!Compound	S1
-concentration	_S__Malate	1.1393149
-concentration	Acetyl_CoA	0.4096399
-concentration	Fumarate	0.15586734
-concentration	cis_Aconitate	0.01839068
-concentration	_6_Phospho_D_gluconate	3.7076747
-concentration	Orthophosphate	10.0001
-concentration	Pyruvate	0.37694504
-concentration	NADPplus	0.0035153846
-concentration	NADPH	0.11389157
-concentration	NADH	0.027415404
-concentration	NADplus	1.00001
-concentration	ATP	3.4491395
-concentration	H2O	1.0000003
-concentration	_2_Oxoglutarate	0.34023009
-concentration	Oxaloacetate	0.0050114237
-concentration	Ubiquinone	0.0057344544
-concentration	D_Erythrose_4_phosphate	0.15497428
-concentration	Ubiquinol	0.099999969
-concentration	ADP	0.60461841
-concentration	Isocitrate	0.022367671
-concentration	D_Ribulose_5_phosphate	0.4874398
-concentration	D_Xylulose_5_phosphate	1.4599626
-concentration	D_Glucose_6_phosphate	1.0253835
-concentration	_3_Phospho_D_glyceroyl_phosphate	0.017460456
-concentration	CoA	1.00001
-concentration	CO2	0.01
-concentration	D_Ribose_5_phosphate	1.1727044
-concentration	Glycerone_phosphate	0.2860035
-concentration	D_Glucose	12.00012
-concentration	D_Fructose_1_6_bisphosphate	1.8723718
-concentration	D_Glyceraldehyde_3_phosphate	0.16016446
-concentration	Phosphoenolpyruvate	0.17931974
-concentration	Citrate	9.9999997
-concentration	Succinyl_CoA	0.25128656
-concentration	_3_Phospho_D_glycerate	1.6019042
-concentration	D_Glucono_1_5_lactone_6_phosphate	0.18780799
-concentration	D_Fructose_6_phosphate	0.1002631
-concentration	_2_Phospho_D_glycerate	0.1121275
-concentration	Succinate	0.52274966
-concentration	Sedoheptulose_7_phosphate	3.2052573
+concentration	_S__Malate	1.1393046
+concentration	Acetyl_CoA	0.40963666
+concentration	Fumarate	0.15586702
+concentration	cis_Aconitate	0.018390415
+concentration	_6_Phospho_D_gluconate	3.7071923
+concentration	Orthophosphate	10.000055
+concentration	Pyruvate	0.37694427
+concentration	NADPplus	0.0035148716
+concentration	NADPH	0.11389207
+concentration	NADH	0.027415315
+concentration	NADplus	1.0000068
+concentration	ATP	3.4491531
+concentration	H2O	1.000005
+concentration	_2_Oxoglutarate	0.3402316
+concentration	Oxaloacetate	0.0050112771
+concentration	Ubiquinone	0.0057344619
+concentration	D_Erythrose_4_phosphate	0.15496064
+concentration	Ubiquinol	0.099923233
+concentration	ADP	0.60461611
+concentration	Isocitrate	0.022365534
+concentration	D_Ribulose_5_phosphate	0.48759829
+concentration	D_Xylulose_5_phosphate	1.4604156
+concentration	D_Glucose_6_phosphate	1.0253907
+concentration	_3_Phospho_D_glyceroyl_phosphate	0.017444716
+concentration	CoA	1.0000055
+concentration	CO2	0.010000046
+concentration	D_Ribose_5_phosphate	1.1727963
+concentration	Glycerone_phosphate	0.28604311
+concentration	D_Glucose	12.00007
+concentration	D_Fructose_1_6_bisphosphate	1.8723672
+concentration	D_Glyceraldehyde_3_phosphate	0.16026709
+concentration	Phosphoenolpyruvate	0.17931884
+concentration	Citrate	9.9993439
+concentration	Succinyl_CoA	0.25128651
+concentration	_3_Phospho_D_glycerate	1.6017636
+concentration	D_Glucono_1_5_lactone_6_phosphate	0.18777961
+concentration	D_Fructose_6_phosphate	0.100259
+concentration	_2_Phospho_D_glycerate	0.11212324
+concentration	Succinate	0.52274757
+concentration	Sedoheptulose_7_phosphate	3.2026548
 		
 !!SBtab TableName='Enzyme concentrations' TableID='EnzymeConcentration' TableType='QuantityMatrix' Unit='mM'		
 !QuantityType	!Reaction	S1
-concentration of enzyme	PTS_RPTSsy	0.0080796206
-concentration of enzyme	PGI_R02740	0.0048490609
-concentration of enzyme	PFK_R04779	0.0035972793
-concentration of enzyme	ALD_R01070	0.0039842335
-concentration of enzyme	TIM_R01015	0.0067617152
-concentration of enzyme	GAP_R01061	0.031574642
-concentration of enzyme	PGK_R01512	0.015713834
-concentration of enzyme	PGM_R01518	0.0090265657
-concentration of enzyme	PGH_R00658	0.026665718
-concentration of enzyme	PYK_R00200	0.0086220566
-concentration of enzyme	PDH_R00209	0.0092968231
-concentration of enzyme	ZWF_R00835	0.0017020287
-concentration of enzyme	GLH_R02035	0.0021171236
-concentration of enzyme	PGD_R01528	0.017599059
-concentration of enzyme	RPI_R01056	0.0036702984
-concentration of enzyme	RPE_R01529	0.0023126164
-concentration of enzyme	TXT_R01641	0.0019979036
-concentration of enzyme	TAL_R08575	0.010552916
-concentration of enzyme	TXT_R01067	0.0018113018
+concentration of enzyme	PTS_RPTSsy	0.0080796642
+concentration of enzyme	PGI_R02740	0.0048490441
+concentration of enzyme	PFK_R04779	0.0035972854
+concentration of enzyme	ALD_R01070	0.0039800261
+concentration of enzyme	TIM_R01015	0.0067618212
+concentration of enzyme	GAP_R01061	0.03157834
+concentration of enzyme	PGK_R01512	0.015715145
+concentration of enzyme	PGM_R01518	0.0090266471
+concentration of enzyme	PGH_R00658	0.026665871
+concentration of enzyme	PYK_R00200	0.0086220663
+concentration of enzyme	PDH_R00209	0.0092968168
+concentration of enzyme	ZWF_R00835	0.0017020464
+concentration of enzyme	GLH_R02035	0.0021171316
+concentration of enzyme	PGD_R01528	0.017595929
+concentration of enzyme	RPI_R01056	0.0036702382
+concentration of enzyme	RPE_R01529	0.0023124559
+concentration of enzyme	TXT_R01641	0.0019975049
+concentration of enzyme	TAL_R08575	0.010552648
+concentration of enzyme	TXT_R01067	0.0018112977
 concentration of enzyme	FBP_R00762	0
-concentration of enzyme	CSN_R00351	0.007154301
-concentration of enzyme	ACN_R01325	0.0050523827
-concentration of enzyme	ACN_R01900	0.0063961693
-concentration of enzyme	ICD_R00709	0.021447823
-concentration of enzyme	KGD_R08549	0.00017419993
-concentration of enzyme	SCS_R00405	0.007597217
-concentration of enzyme	SDH_R02164	0.0024347529
-concentration of enzyme	FUM_R01082	0.0017942103
-concentration of enzyme	MDH_R00342	0.024283021
-concentration of enzyme	PPC_R00345	0.00089422814
+concentration of enzyme	CSN_R00351	0.0071542504
+concentration of enzyme	ACN_R01325	0.005052427
+concentration of enzyme	ACN_R01900	0.0063961123
+concentration of enzyme	ICD_R00709	0.021445443
+concentration of enzyme	KGD_R08549	0.000174199
+concentration of enzyme	SCS_R00405	0.007597137
+concentration of enzyme	SDH_R02164	0.0024347402
+concentration of enzyme	FUM_R01082	0.0017942047
+concentration of enzyme	MDH_R00342	0.024282879
+concentration of enzyme	PPC_R00345	0.00089423029
 		
-!!SBtab TableName='Gibbs free energies of reaction' TableID='ReactionGibbsFreeEnergy' TableType='QuantityMatrix' Unit='kJ/mol'		
+!!SBtab TableName='Gibbs free energies of reaction' TableID='ReactionGibbsFreeEnergy' TableType='QuantityMatrix' Unit='kJ/mol' StandardConcentration='1M'		
 !QuantityType	!Reaction	S1
-Gibbs energy of reaction	PTS_RPTSsy	-49.016629
-Gibbs energy of reaction	PGI_R02740	-3.7202236
-Gibbs energy of reaction	PFK_R04779	-16.275275
-Gibbs energy of reaction	ALD_R01070	-5.0594155
-Gibbs energy of reaction	TIM_R01015	-0.83040262
-Gibbs energy of reaction	GAP_R01061	-3.7941717
-Gibbs energy of reaction	PGK_R01512	-2.4723382
-Gibbs energy of reaction	PGM_R01518	-4.1930017
-Gibbs energy of reaction	PGH_R00658	-3.3938165
-Gibbs energy of reaction	PYK_R00200	-18.005738
-Gibbs energy of reaction	PDH_R00209	-55.869278
-Gibbs energy of reaction	ZWF_R00835	-2.3361317
-Gibbs energy of reaction	GLH_R02035	-17.604571
-Gibbs energy of reaction	PGD_R01528	-14.686949
-Gibbs energy of reaction	RPI_R01056	-0.34608094
-Gibbs energy of reaction	RPE_R01529	-0.60892327
-Gibbs energy of reaction	TXT_R01641	-6.7526834
-Gibbs energy of reaction	TAL_R08575	-9.5432342
-Gibbs energy of reaction	TXT_R01067	-16.597944
-Gibbs energy of reaction	FBP_R00762	-28.084959
-Gibbs energy of reaction	CSN_R00351	-13.893196
-Gibbs energy of reaction	ACN_R01325	-6.989316
-Gibbs energy of reaction	ACN_R01900	-1.3838319
-Gibbs energy of reaction	ICD_R00709	-25.445493
-Gibbs energy of reaction	KGD_R08549	-48.328059
-Gibbs energy of reaction	SCS_R00405	-0.098496136
-Gibbs energy of reaction	SDH_R02164	-17.152414
-Gibbs energy of reaction	FUM_R01082	-1.1086697
-Gibbs energy of reaction	MDH_R00342	-0.13579606
-Gibbs energy of reaction	PPC_R00345	27.391567
+Gibbs energy of reaction	PTS_RPTSsy	-49.01636
+Gibbs energy of reaction	PGI_R02740	-3.7203307
+Gibbs energy of reaction	PFK_R04779	-16.275189
+Gibbs energy of reaction	ALD_R01070	-5.0643607
+Gibbs energy of reaction	TIM_R01015	-0.83019835
+Gibbs energy of reaction	GAP_R01061	-3.7921559
+Gibbs energy of reaction	PGK_R01512	-2.4712804
+Gibbs energy of reaction	PGM_R01518	-4.1929634
+Gibbs energy of reaction	PGH_R00658	-3.3937981
+Gibbs energy of reaction	PYK_R00200	-18.005711
+Gibbs energy of reaction	PDH_R00209	-55.86926
+Gibbs energy of reaction	ZWF_R00835	-2.3362229
+Gibbs energy of reaction	GLH_R02035	-17.604538
+Gibbs energy of reaction	PGD_R01528	-14.691845
+Gibbs energy of reaction	RPI_R01056	-0.34606316
+Gibbs energy of reaction	RPE_R01529	-0.60893746
+Gibbs energy of reaction	TXT_R01641	-6.7540879
+Gibbs energy of reaction	TAL_R08575	-9.5430538
+Gibbs energy of reaction	TXT_R01067	-16.597011
+Gibbs energy of reaction	FBP_R00762	-28.09192
+Gibbs energy of reaction	CSN_R00351	-13.893214
+Gibbs energy of reaction	ACN_R01325	-6.9892033
+Gibbs energy of reaction	ACN_R01900	-1.383929
+Gibbs energy of reaction	ICD_R00709	-25.452108
+Gibbs energy of reaction	KGD_R08549	-48.32803
+Gibbs energy of reaction	SCS_R00405	-0.098499237
+Gibbs energy of reaction	SDH_R02164	-17.154315
+Gibbs energy of reaction	FUM_R01082	-1.1086869
+Gibbs energy of reaction	MDH_R00342	-0.13580173
+Gibbs energy of reaction	PPC_R00345	27.391635

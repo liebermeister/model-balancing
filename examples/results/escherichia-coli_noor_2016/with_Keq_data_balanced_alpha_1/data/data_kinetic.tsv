@@ -1,4 +1,4 @@
-!!SBtab SBtabVersion='1.1' TableID='ParameterData' TableType='Quantity'											
+!!SBtab TableID='ParameterData' TableType='Quantity' StandardConcentration='1M'											
 !QuantityType	!Compound	!Reaction	!Unit	!Median	!Mean	!Std	!GeomStd	!Lower	!Upper	!Compound:Identifiers:kegg.compound	!Reaction:Identifiers:kegg.reaction
 catalytic rate constant geometric mean		PTS_RPTSsy	1/s	12.49	13.560068	5.7320446	1.5	NaN	NaN		RPTSsy
 catalytic rate constant geometric mean		PGI_R02740	1/s	177.2	192.38143	81.322522	1.5	NaN	NaN		R02740
@@ -180,9 +180,9 @@ concentration	Sedoheptulose_7_phosphate		mM	0.3	0.30502784	0.056078528	1.2	NaN	N
 equilibrium constant		PTS_RPTSsy	dimensionless	56620000	61470861	25984657	1.5	NaN	NaN		RPTSsy
 equilibrium constant		PGI_R02740	dimensionless	0.3637	0.39485963	0.1669131	1.5	NaN	NaN		R02740
 equilibrium constant		PFK_R04779	dimensionless	1753	1903.1865	804.50554	1.5	NaN	NaN		R04779
-equilibrium constant		ALD_R01070	dimensionless	0.1889	0.20508382	0.086692012	1.5	NaN	NaN		R01070
+equilibrium constant		ALD_R01070	dimensionless	0.0001889	0.00020508382	8.6692012e-05	1.5	NaN	NaN		R01070
 equilibrium constant		TIM_R01015	dimensionless	0.2992	0.32483366	0.13731207	1.5	NaN	NaN		R01015
-equilibrium constant		GAP_R01061	dimensionless	0.0007102	0.00077104566	0.00032593259	1.5	NaN	NaN		R01061
+equilibrium constant		GAP_R01061	dimensionless	0.7102	0.77104566	0.32593259	1.5	NaN	NaN		R01061
 equilibrium constant		PGK_R01512	dimensionless	1183	1284.3523	542.91503	1.5	NaN	NaN		R01512
 equilibrium constant		PGM_R01518	dimensionless	0.2762	0.29986315	0.12675666	1.5	NaN	NaN		R01518
 equilibrium constant		PGH_R00658	dimensionless	5.178	5.6216199	2.3763432	1.5	NaN	NaN		R00658
@@ -190,17 +190,17 @@ equilibrium constant		PYK_R00200	dimensionless	13970	15166.866	6411.2621	1.5	NaN
 equilibrium constant		PDH_R00209	dimensionless	1663000	1805475.8	763201.77	1.5	NaN	NaN		R00209
 equilibrium constant		ZWF_R00835	dimensionless	7.557	8.2044383	3.4681394	1.5	NaN	NaN		R00835
 equilibrium constant		GLH_R02035	dimensionless	16990	18445.601	7797.2328	1.5	NaN	NaN		R02035
-equilibrium constant		PGD_R01528	dimensionless	10.57	11.475574	4.8508976	1.5	NaN	NaN		R01528
+equilibrium constant		PGD_R01528	dimensionless	0.01057	0.011475574	0.0048508976	1.5	NaN	NaN		R01528
 equilibrium constant		RPI_R01056	dimensionless	1.954	2.121407	0.89675061	1.5	NaN	NaN		R01056
 equilibrium constant		RPE_R01529	dimensionless	3.889	4.2221861	1.7847815	1.5	NaN	NaN		R01529
 equilibrium constant		TXT_R01641	dimensionless	4.743	5.1493517	2.1767084	1.5	NaN	NaN		R01641
 equilibrium constant		TAL_R08575	dimensionless	1.303	1.4146332	0.59798672	1.5	NaN	NaN		R08575
 equilibrium constant		TXT_R01067	dimensionless	59.58	64.684456	27.343092	1.5	NaN	NaN		R01067
-equilibrium constant		FBP_R00762	dimensionless	48630	52796.326	22317.801	1.5	NaN	NaN		R00762
+equilibrium constant		FBP_R00762	dimensionless	48.63	52.796326	22.317801	1.5	NaN	NaN		R00762
 equilibrium constant		CSN_R00351	dimensionless	1444000	1567713.2	662695.95	1.5	NaN	NaN		R00351
 equilibrium constant		ACN_R01325	dimensionless	0.02944	0.031962242	0.01351092	1.5	NaN	NaN		R01325
 equilibrium constant		ACN_R01900	dimensionless	1.569	1.7034225	0.72006229	1.5	NaN	NaN		R01900
-equilibrium constant		ICD_R00709	dimensionless	99.55	108.07885	45.686552	1.5	NaN	NaN		R00709
+equilibrium constant		ICD_R00709	dimensionless	0.09955	0.10807885	0.045686552	1.5	NaN	NaN		R00709
 equilibrium constant		KGD_R08549	dimensionless	91950	99827.723	42198.679	1.5	NaN	NaN		R08549
 equilibrium constant		SCS_R00405	dimensionless	0.9479	1.0291104	0.43502042	1.5	NaN	NaN		R00405
 equilibrium constant		SDH_R02164	dimensionless	5922	6429.3613	2717.7877	1.5	NaN	NaN		R02164

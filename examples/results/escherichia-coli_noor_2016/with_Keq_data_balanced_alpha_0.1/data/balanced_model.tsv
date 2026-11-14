@@ -1,4 +1,4 @@
-!!!SBtab Document='MBresult' DocumentName='MB result' StringencyAlpha='0.10' CalculationTime='4.031828 s' Date='2026-11-01' SBtabVersion='1.1'						
+!!!SBtab Document='MBresult' DocumentName='MB result' StringencyAlpha='0.10' CalculationTime='5.264727 s' Date='2026-11-14' SBtabVersion='1.1'						
 						
 !!SBtab TableID='Reaction' TableType='Reaction'						
 !ID	!ReactionFormula	!Name	!NameForPlots	!Identifiers:kegg.reaction	!IsReversible	!Gene
@@ -148,6 +148,236 @@ SDH_R02164	0.402092	-0.03917
 FUM_R01082	0.340351	0.035483				
 MDH_R00342	0.33416	0.140744				
 PPC_R00345	0.40095304	0.50690003				
+						
+!!SBtab TableID='Parameter' TableType='Quantity' StandardConcentration='1M'						
+!QuantityType	!Reaction	!Compound	!Mode	!Unit		
+equilibrium constant	PTS_RPTSsy		49849426	dimensionless		
+equilibrium constant	PGI_R02740		0.37067755	dimensionless		
+equilibrium constant	PFK_R04779		1712.6427	dimensionless		
+equilibrium constant	ALD_R01070		0.00019012977	dimensionless		
+equilibrium constant	TIM_R01015		0.39492924	dimensionless		
+equilibrium constant	GAP_R01061		0.87638723	dimensionless		
+equilibrium constant	PGK_R01512		1250.3353	dimensionless		
+equilibrium constant	PGM_R01518		0.27971151	dimensionless		
+equilibrium constant	PGH_R00658		5.097611	dimensionless		
+equilibrium constant	PYK_R00200		13422.168	dimensionless		
+equilibrium constant	PDH_R00209		1575748.9	dimensionless		
+equilibrium constant	ZWF_R00835		7.9711232	dimensionless		
+equilibrium constant	GLH_R02035		16715.852	dimensionless		
+equilibrium constant	PGD_R01528		0.010533267	dimensionless		
+equilibrium constant	RPI_R01056		2.0218175	dimensionless		
+equilibrium constant	RPE_R01529		3.8139082	dimensionless		
+equilibrium constant	TXT_R01641		4.7371059	dimensionless		
+equilibrium constant	TAL_R08575		1.293261	dimensionless		
+equilibrium constant	TXT_R01067		58.096905	dimensionless		
+equilibrium constant	FBP_R00762		48.5386	dimensionless		
+equilibrium constant	CSN_R00351		1433376.4	dimensionless		
+equilibrium constant	ACN_R01325		0.029577165	dimensionless		
+equilibrium constant	ACN_R01900		1.6347597	dimensionless		
+equilibrium constant	ICD_R00709		0.096529392	dimensionless		
+equilibrium constant	KGD_R08549		85770.655	dimensionless		
+equilibrium constant	SCS_R00405		1.2452695	dimensionless		
+equilibrium constant	SDH_R02164		5660.1745	dimensionless		
+equilibrium constant	FUM_R01082		9.1516218	dimensionless		
+equilibrium constant	MDH_R00342		7.2017309e-05	dimensionless		
+equilibrium constant	PPC_R00345		3.965051e-07	dimensionless		
+catalytic rate constant geometric mean	PTS_RPTSsy		0.9822939	1/s		
+catalytic rate constant geometric mean	PGI_R02740		419.78952	1/s		
+catalytic rate constant geometric mean	PFK_R04779		27.7274	1/s		
+catalytic rate constant geometric mean	ALD_R01070		258.03282	1/s		
+catalytic rate constant geometric mean	TIM_R01015		1624.8971	1/s		
+catalytic rate constant geometric mean	GAP_R01061		9999.2551	1/s		
+catalytic rate constant geometric mean	PGK_R01512		1690.4425	1/s		
+catalytic rate constant geometric mean	PGM_R01518		391.35845	1/s		
+catalytic rate constant geometric mean	PGH_R00658		86.771367	1/s		
+catalytic rate constant geometric mean	PYK_R00200		7.6972254	1/s		
+catalytic rate constant geometric mean	PDH_R00209		0.8372743	1/s		
+catalytic rate constant geometric mean	ZWF_R00835		2982.7004	1/s		
+catalytic rate constant geometric mean	GLH_R02035		71.293319	1/s		
+catalytic rate constant geometric mean	PGD_R01528		101.61315	1/s		
+catalytic rate constant geometric mean	RPI_R01056		300.49297	1/s		
+catalytic rate constant geometric mean	RPE_R01529		28.722509	1/s		
+catalytic rate constant geometric mean	TXT_R01641		188.65858	1/s		
+catalytic rate constant geometric mean	TAL_R08575		188.92084	1/s		
+catalytic rate constant geometric mean	TXT_R01067		14.94299	1/s		
+catalytic rate constant geometric mean	FBP_R00762		199.98679	1/s		
+catalytic rate constant geometric mean	CSN_R00351		191.01176	1/s		
+catalytic rate constant geometric mean	ACN_R01325		270.87281	1/s		
+catalytic rate constant geometric mean	ACN_R01900		377.90022	1/s		
+catalytic rate constant geometric mean	ICD_R00709		3.6146962	1/s		
+catalytic rate constant geometric mean	KGD_R08549		0.086588784	1/s		
+catalytic rate constant geometric mean	SCS_R00405		228.80394	1/s		
+catalytic rate constant geometric mean	SDH_R02164		1.6372156	1/s		
+catalytic rate constant geometric mean	FUM_R01082		1911.9903	1/s		
+catalytic rate constant geometric mean	MDH_R00342		1744.4174	1/s		
+catalytic rate constant geometric mean	PPC_R00345		18.405395	1/s		
+Michaelis constant	FUM_R01082	_S__Malate	0.12226112	mM		
+Michaelis constant	MDH_R00342	_S__Malate	0.11948701	mM		
+Michaelis constant	PDH_R00209	Acetyl_CoA	0.20939325	mM		
+Michaelis constant	CSN_R00351	Acetyl_CoA	0.10052223	mM		
+Michaelis constant	SDH_R02164	Fumarate	0.16129674	mM		
+Michaelis constant	FUM_R01082	Fumarate	0.077064618	mM		
+Michaelis constant	ACN_R01325	cis_Aconitate	0.096022543	mM		
+Michaelis constant	ACN_R01900	cis_Aconitate	0.092673855	mM		
+Michaelis constant	GLH_R02035	_6_Phospho_D_gluconate	0.087776303	mM		
+Michaelis constant	PGD_R01528	_6_Phospho_D_gluconate	0.097674358	mM		
+Michaelis constant	GAP_R01061	Orthophosphate	0.18695011	mM		
+Michaelis constant	FBP_R00762	Orthophosphate	0.10000057	mM		
+Michaelis constant	SCS_R00405	Orthophosphate	0.098738908	mM		
+Michaelis constant	PPC_R00345	Orthophosphate	0.073489268	mM		
+Michaelis constant	PTS_RPTSsy	Pyruvate	0.64926659	mM		
+Michaelis constant	PYK_R00200	Pyruvate	0.082686799	mM		
+Michaelis constant	PDH_R00209	Pyruvate	0.0603287	mM		
+Michaelis constant	ZWF_R00835	NADPplus	0.067673101	mM		
+Michaelis constant	PGD_R01528	NADPplus	0.1103767	mM		
+Michaelis constant	ZWF_R00835	NADPH	0.080571243	mM		
+Michaelis constant	PGD_R01528	NADPH	0.10558714	mM		
+Michaelis constant	GAP_R01061	NADH	0.051868853	mM		
+Michaelis constant	PDH_R00209	NADH	0.20958661	mM		
+Michaelis constant	ICD_R00709	NADH	0.15697636	mM		
+Michaelis constant	KGD_R08549	NADH	0.27437401	mM		
+Michaelis constant	MDH_R00342	NADH	0.078770806	mM		
+Michaelis constant	GAP_R01061	NADplus	0.15459118	mM		
+Michaelis constant	PDH_R00209	NADplus	0.052087356	mM		
+Michaelis constant	ICD_R00709	NADplus	0.086557992	mM		
+Michaelis constant	KGD_R08549	NADplus	0.040044849	mM		
+Michaelis constant	MDH_R00342	NADplus	0.11880044	mM		
+Michaelis constant	PFK_R04779	ATP	0.10919075	mM		
+Michaelis constant	PGK_R01512	ATP	0.1237991	mM		
+Michaelis constant	PYK_R00200	ATP	0.071947639	mM		
+Michaelis constant	SCS_R00405	ATP	0.10120882	mM		
+Michaelis constant	ICD_R00709	_2_Oxoglutarate	0.12519265	mM		
+Michaelis constant	KGD_R08549	_2_Oxoglutarate	0.045022768	mM		
+Michaelis constant	CSN_R00351	Oxaloacetate	0.10052634	mM		
+Michaelis constant	MDH_R00342	Oxaloacetate	0.078610146	mM		
+Michaelis constant	PPC_R00345	Oxaloacetate	0.19229819	mM		
+Michaelis constant	SDH_R02164	Ubiquinone	0.18553183	mM		
+Michaelis constant	TAL_R08575	D_Erythrose_4_phosphate	0.10025391	mM		
+Michaelis constant	TXT_R01067	D_Erythrose_4_phosphate	0.11071027	mM		
+Michaelis constant	SDH_R02164	Ubiquinol	0.1657125	mM		
+Michaelis constant	PFK_R04779	ADP	0.096996686	mM		
+Michaelis constant	PGK_R01512	ADP	0.079085153	mM		
+Michaelis constant	PYK_R00200	ADP	0.14219292	mM		
+Michaelis constant	SCS_R00405	ADP	0.098498449	mM		
+Michaelis constant	ACN_R01900	Isocitrate	0.09358587	mM		
+Michaelis constant	ICD_R00709	Isocitrate	0.16969256	mM		
+Michaelis constant	PGD_R01528	D_Ribulose_5_phosphate	0.1031283	mM		
+Michaelis constant	RPI_R01056	D_Ribulose_5_phosphate	0.098355658	mM		
+Michaelis constant	RPE_R01529	D_Ribulose_5_phosphate	0.084782796	mM		
+Michaelis constant	RPE_R01529	D_Xylulose_5_phosphate	0.1242494	mM		
+Michaelis constant	TXT_R01641	D_Xylulose_5_phosphate	0.10012776	mM		
+Michaelis constant	TXT_R01067	D_Xylulose_5_phosphate	0.11270339	mM		
+Michaelis constant	PTS_RPTSsy	D_Glucose_6_phosphate	0.64909919	mM		
+Michaelis constant	PGI_R02740	D_Glucose_6_phosphate	0.1050169	mM		
+Michaelis constant	ZWF_R00835	D_Glucose_6_phosphate	0.11090932	mM		
+Michaelis constant	GAP_R01061	_3_Phospho_D_glyceroyl_phosphate	0.051841342	mM		
+Michaelis constant	PGK_R01512	_3_Phospho_D_glyceroyl_phosphate	0.078175162	mM		
+Michaelis constant	PDH_R00209	CoA	0.052087341	mM		
+Michaelis constant	CSN_R00351	CoA	0.099599746	mM		
+Michaelis constant	KGD_R08549	CoA	0.040044898	mM		
+Michaelis constant	SCS_R00405	CoA	0.10109652	mM		
+Michaelis constant	PDH_R00209	CO2	0.20961324	mM		
+Michaelis constant	PGD_R01528	CO2	0.10856405	mM		
+Michaelis constant	ICD_R00709	CO2	0.16206099	mM		
+Michaelis constant	KGD_R08549	CO2	0.27438433	mM		
+Michaelis constant	PPC_R00345	CO2	0.13841192	mM		
+Michaelis constant	RPI_R01056	D_Ribose_5_phosphate	0.1010904	mM		
+Michaelis constant	TXT_R01641	D_Ribose_5_phosphate	0.09959015	mM		
+Michaelis constant	ALD_R01070	Glycerone_phosphate	0.097905293	mM		
+Michaelis constant	TIM_R01015	Glycerone_phosphate	0.099240952	mM		
+Michaelis constant	PTS_RPTSsy	D_Glucose	0.015472631	mM		
+Michaelis constant	PFK_R04779	D_Fructose_1_6_bisphosphate	0.093577112	mM		
+Michaelis constant	ALD_R01070	D_Fructose_1_6_bisphosphate	0.10157627	mM		
+Michaelis constant	FBP_R00762	D_Fructose_1_6_bisphosphate	0.099999433	mM		
+Michaelis constant	ALD_R01070	D_Glyceraldehyde_3_phosphate	0.097459346	mM		
+Michaelis constant	TIM_R01015	D_Glyceraldehyde_3_phosphate	0.085681904	mM		
+Michaelis constant	GAP_R01061	D_Glyceraldehyde_3_phosphate	0.081155146	mM		
+Michaelis constant	TXT_R01641	D_Glyceraldehyde_3_phosphate	0.10062477	mM		
+Michaelis constant	TAL_R08575	D_Glyceraldehyde_3_phosphate	0.1004814	mM		
+Michaelis constant	TXT_R01067	D_Glyceraldehyde_3_phosphate	0.12623491	mM		
+Michaelis constant	PTS_RPTSsy	Phosphoenolpyruvate	0.021088302	mM		
+Michaelis constant	PGH_R00658	Phosphoenolpyruvate	0.10134557	mM		
+Michaelis constant	PYK_R00200	Phosphoenolpyruvate	0.14353497	mM		
+Michaelis constant	PPC_R00345	Phosphoenolpyruvate	0.13712139	mM		
+Michaelis constant	CSN_R00351	Citrate	0.099493459	mM		
+Michaelis constant	ACN_R01325	Citrate	0.10404115	mM		
+Michaelis constant	KGD_R08549	Succinyl_CoA	0.27430293	mM		
+Michaelis constant	SCS_R00405	Succinyl_CoA	0.098231906	mM		
+Michaelis constant	PGK_R01512	_3_Phospho_D_glycerate	0.12087568	mM		
+Michaelis constant	PGM_R01518	_3_Phospho_D_glycerate	0.1064199	mM		
+Michaelis constant	ZWF_R00835	D_Glucono_1_5_lactone_6_phosphate	0.076301634	mM		
+Michaelis constant	GLH_R02035	D_Glucono_1_5_lactone_6_phosphate	0.11475552	mM		
+Michaelis constant	PGI_R02740	D_Fructose_6_phosphate	0.093074105	mM		
+Michaelis constant	PFK_R04779	D_Fructose_6_phosphate	0.11809708	mM		
+Michaelis constant	TAL_R08575	D_Fructose_6_phosphate	0.10027202	mM		
+Michaelis constant	TXT_R01067	D_Fructose_6_phosphate	0.11941663	mM		
+Michaelis constant	FBP_R00762	D_Fructose_6_phosphate	0.10000058	mM		
+Michaelis constant	PGM_R01518	_2_Phospho_D_glycerate	0.092790412	mM		
+Michaelis constant	PGH_R00658	_2_Phospho_D_glycerate	0.10504161	mM		
+Michaelis constant	SCS_R00405	Succinate	0.10097728	mM		
+Michaelis constant	SDH_R02164	Succinate	0.077453188	mM		
+Michaelis constant	TXT_R01641	Sedoheptulose_7_phosphate	0.10055	mM		
+Michaelis constant	TAL_R08575	Sedoheptulose_7_phosphate	0.10022539	mM		
+substrate catalytic rate constant	PTS_RPTSsy		192.97781	1/s		
+substrate catalytic rate constant	PGI_R02740		271.48441	1/s		
+substrate catalytic rate constant	PFK_R04779		1367.7029	1/s		
+substrate catalytic rate constant	ALD_R01070		367.0974	1/s		
+substrate catalytic rate constant	TIM_R01015		1098.9714	1/s		
+substrate catalytic rate constant	GAP_R01061		276.4633	1/s		
+substrate catalytic rate constant	PGK_R01512		38420.88	1/s		
+substrate catalytic rate constant	PGM_R01518		221.66124	1/s		
+substrate catalytic rate constant	PGH_R00658		199.45185	1/s		
+substrate catalytic rate constant	PYK_R00200		1651.7222	1/s		
+substrate catalytic rate constant	PDH_R00209		140.19517	1/s		
+substrate catalytic rate constant	ZWF_R00835		9304.7454	1/s		
+substrate catalytic rate constant	GLH_R02035		10539.287	1/s		
+substrate catalytic rate constant	PGD_R01528		995.91668	1/s		
+substrate catalytic rate constant	RPI_R01056		421.45383	1/s		
+substrate catalytic rate constant	RPE_R01529		46.335537	1/s		
+substrate catalytic rate constant	TXT_R01641		407.63838	1/s		
+substrate catalytic rate constant	TAL_R08575		215.03747	1/s		
+substrate catalytic rate constant	TXT_R01067		103.62255	1/s		
+substrate catalytic rate constant	FBP_R00762		139328.91	1/s		
+substrate catalytic rate constant	CSN_R00351		230932.39	1/s		
+substrate catalytic rate constant	ACN_R01325		48.490833	1/s		
+substrate catalytic rate constant	ACN_R01900		480.81453	1/s		
+substrate catalytic rate constant	ICD_R00709		76.267725	1/s		
+substrate catalytic rate constant	KGD_R08549		1.4994351	1/s		
+substrate catalytic rate constant	SCS_R00405		245.52244	1/s		
+substrate catalytic rate constant	SDH_R02164		90.314859	1/s		
+substrate catalytic rate constant	FUM_R01082		4592.1708	1/s		
+substrate catalytic rate constant	MDH_R00342		22.413841	1/s		
+substrate catalytic rate constant	PPC_R00345		0.010000685	1/s		
+product catalytic rate constant	PTS_RPTSsy		0.0050000636	1/s		
+product catalytic rate constant	PGI_R02740		649.10998	1/s		
+product catalytic rate constant	PFK_R04779		0.56211674	1/s		
+product catalytic rate constant	ALD_R01070		181.37131	1/s		
+product catalytic rate constant	TIM_R01015		2402.5105	1/s		
+product catalytic rate constant	GAP_R01061		361657.78	1/s		
+product catalytic rate constant	PGK_R01512		74.376115	1/s		
+product catalytic rate constant	PGM_R01518		690.97076	1/s		
+product catalytic rate constant	PGH_R00658		37.749813	1/s		
+product catalytic rate constant	PYK_R00200		0.035870001	1/s		
+product catalytic rate constant	PDH_R00209		0.0050003739	1/s		
+product catalytic rate constant	ZWF_R00835		956.12522	1/s		
+product catalytic rate constant	GLH_R02035		0.48226575	1/s		
+product catalytic rate constant	PGD_R01528		10.367567	1/s		
+product catalytic rate constant	RPI_R01056		214.24892	1/s		
+product catalytic rate constant	RPE_R01529		17.804531	1/s		
+product catalytic rate constant	TXT_R01641		87.312825	1/s		
+product catalytic rate constant	TAL_R08575		165.97612	1/s		
+product catalytic rate constant	TXT_R01067		2.1548681	1/s		
+product catalytic rate constant	FBP_R00762		0.28705254	1/s		
+product catalytic rate constant	CSN_R00351		0.1579921	1/s		
+product catalytic rate constant	ACN_R01325		1513.1123	1/s		
+product catalytic rate constant	ACN_R01900		297.01385	1/s		
+product catalytic rate constant	ICD_R00709		0.17131792	1/s		
+product catalytic rate constant	KGD_R08549		0.0050002949	1/s		
+product catalytic rate constant	SCS_R00405		213.22386	1/s		
+product catalytic rate constant	SDH_R02164		0.029679222	1/s		
+product catalytic rate constant	FUM_R01082		796.07379	1/s		
+product catalytic rate constant	MDH_R00342		135763.97	1/s		
+product catalytic rate constant	PPC_R00345		33873.537	1/s		
 						
 !!SBtab TableID='ConcentrationConstraint' TableType='Quantity' TableName='Metabolite concentration constraints'						
 !QuantityType	!Compound	!Min	!Max			
