@@ -21,5 +21,5 @@ forward mass action term	1/s	Reaction	Multiplicative	1		1000	1e-7	1e7	1	2	thetaf
 reverse mass action term	1/s	Reaction	Multiplicative	1		1000	1e-7	1e7	1	2	thetar	Dynamic	Derived	0		thtr	[[ 1/(2*RT) * h * Nt], I_reaction, - 1/2 * h * abs(Nkm), 0, 0, h * Nrt, 0, 0]
 forward enzyme mass action term	mM/s	Reaction	Multiplicative	1		1000	1e-7	1e7	1	2	tauf	Dynamic	Derived	0		tauf	[[-1/(2*RT) * h * Nt], I_reaction, - 1/2 * h * abs(Nkm), 0, 0, h * Nft, I_reaction, 0]
 reverse enzyme mass action term	mM/s	Reaction	Multiplicative	1		1000	1e-7	1e7	1	2	taur	Dynamic	Derived	0		taur	[[ 1/(2*RT) * h * Nt], I_reaction, - 1/2 * h * abs(Nkm), 0, 0, h * Nrt, I_reaction, 0]
-Michaelis constant product	mM	Reaction	Multiplicative	1		1000	1	1000	1	2	KMprod	Kinetic	Derived	0	Local parameter	kmprod	[0, 0, Nkm, 0, 0, 0, 0, 0]
+Michaelis constant product	mM	Reaction	Multiplicative	1		1000	0.001	1000	1	2	KMprod	Kinetic	Derived	0	Local parameter	kmprod	[0, 0, Nkm, 0, 0, 0, 0, 0]
 catalytic constant ratio	dimensionless	Reaction	Multiplicative	1		10	1e-10	1e10	1	2	Kcatratio	Kinetic	Derived	0	Local parameter	kcrat	[-1/RT * Nt], I_reaction, [-1 * Nkm], 0, 0, 0, 0, 0]
