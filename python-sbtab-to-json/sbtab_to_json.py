@@ -449,7 +449,13 @@ def build_network(document: Dict[str, Table]) -> Network:
     metabolite_bigg = [""] * nm
     if compound_table is not None:
         metabolite_kegg = _column_or_empty(compound_table, "Identifiers:kegg.compound", nm)
-        metabolite_bigg = _column_or_empty(compound_table, "Identifiers:bigg.compound", nm)
+        # BiGG metabolite IDs: !Identifiers:bigg.metabolite (older files: bigg.compound)
+        bigg_column = (
+            "Identifiers:bigg.metabolite"
+            if compound_table.has("Identifiers:bigg.metabolite")
+            else "Identifiers:bigg.compound"
+        )
+        metabolite_bigg = _column_or_empty(compound_table, bigg_column, nm)
     reaction_kegg = _column_or_empty(reaction_table, "Identifiers:kegg.reaction", nr)
     reaction_bigg = _column_or_empty(reaction_table, "Identifiers:bigg.reaction", nr)
 
