@@ -5,7 +5,7 @@
 !RequiredIn	!RequiredTable	!TableID	!File	!IsOptional	!RequiredColumns	!Comment
 Input	Reaction	Reaction	model file	False	ID, ReactionFormula, Identifiers:kegg.reaction, KineticRegulation	Model (alternatively given as SBML file)
 Input	Compound	Compound	model file	False	ID, Identifiers:kegg.compound	Model (alternatively given as SBML file)
-Input	Position	Position	model file	True	Element, PositionX, PositionY	Network layout for graphics
+Input	Position	Position	model file	True	Element, Position:x, Position:y	Network layout for graphics
 Input	Quantity	ConcentrationConstraint	constraint file	True	Compound, Min, Max	Metabolite concentration bounds
 Input	Quantity	ParameterData	kinetic data file	True	QuantityType, Reaction, Compound, Mean, Std, Unit	Kinetic data
 Input	QuantityMatrix	FluxData	state data file	False	Reaction, [one column per sample]	Flux data (mM/s)
@@ -14,7 +14,7 @@ Input	QuantityMatrix	EnzymeConcentrationData	state data file	False	Reaction, [on
 Input	QuantityInfo	PriorTable	prior file	True	QuantityType, Symbol, Unit, PriorMedian, PriorGeometricStd, LowerBound, UpperBound, DataGeometricStd	Default: mb_prior.tsv
 Output	Reaction	Reaction	balanced model state file	False	ID, ReactionFormula	Balanced kinetic model
 Output	Compound	Compound	balanced model state file	False	ID	Balanced kinetic model
-Output	Position	Position	balanced model state file	True	Element, PositionX, PositionY	Network layout
+Output	Position	Position	balanced model state file	True	Element, Position:x, Position:y	Network layout
 Output	Quantity	Parameter	balanced model state file	False	QuantityType, Reaction, Compound, Value, Unit	Balanced kinetic constants
 Output	QuantityMatrix	Flux	balanced state runs file	False	QuantityType, Reaction, [one column per sample]	Fluxes (mM/s)
 Output	QuantityMatrix	MetaboliteConcentration	balanced state runs file	False	QuantityType, Compound, [one column per sample]	Balanced metabolite concentrations (mM)

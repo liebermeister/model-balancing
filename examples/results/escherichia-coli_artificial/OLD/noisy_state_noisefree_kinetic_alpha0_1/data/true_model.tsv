@@ -77,7 +77,7 @@ Succinate	Succinate	False
 Sedoheptulose_7_phosphate	Sedoheptulose_7_phosphate	False		
 				
 !!SBtab TableID='Position' TableType='Position' TableName='Network layout'				
-!Element	!PositionX	!PositionY		
+!Element	!Position:x	!Position:y		
 _S__Malate	0.32772	0.095058		
 Acetyl_CoA	0.359426	0.22902		
 Fumarate	0.362438	-0.001611		
