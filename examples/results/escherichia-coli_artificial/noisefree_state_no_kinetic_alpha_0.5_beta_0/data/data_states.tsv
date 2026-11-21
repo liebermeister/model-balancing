@@ -1,6 +1,7 @@
 !!!SBtab Date='2026-11-13' SBtabVersion='1.1'										
 										
 !!SBtab TableName='Metabolic fluxes' TableID='FluxData' TableType='QuantityMatrix' Unit='mM/s'										
+% Note (2026-11-21): in this table, 11 of 29 rows refer to model reactions (column !Reaction) that are written opposite to their KEGG reaction, but have a plain KEGG ID in !Reaction:Identifiers:kegg.reaction (meaning: the orientation of the KEGG reaction, SBtab 1.1/1.2) instead of ["R01015","orientation-reversed"] (ACN_R01900, CSN_R00351, FUM_R01082, PGK_R01512, PGM_R01518, PYK_R00200, ...). The values refer to the model reactions. The file is kept unchanged as a legacy version.
 !QuantityType	!Reaction	!Reaction:Identifiers:kegg.reaction	state_1_Mean	state_1_Std	state_2_Mean	state_2_Std	state_3_Mean	state_3_Std	state_4_Mean	state_4_Std
 rate of reaction	PTS_RPTSsy	RPTSsy	0.00033328494	7.7892586e-05	0.00047988482	0.00010721256	0.00027088157	6.541191e-05	0.00041106806	9.3449208e-05
 rate of reaction	PGI_R02740	R02740	0.00022855294	5.6946185e-05	0.00034118431	7.9472458e-05	0.00051796715	0.00011482903	0.00029953668	7.1142932e-05
@@ -77,6 +78,7 @@ concentration	Succinate	C00042	0.92212103	0.16952941	0.20762639	0.038171541	0.10
 concentration	Sedoheptulose_7_phosphate	C05382	0.46668814	0.08579933	0.70703674	0.12998676	0.63747958	0.11719887	0.95664831	0.17587716
 										
 !!SBtab TableName='Enzyme concentrations' TableID='EnzymeConcentrationData' TableType='QuantityMatrix' Unit='mM'										
+% Note (2026-11-21): in this table, 11 of 29 rows refer to model reactions (column !Reaction) that are written opposite to their KEGG reaction, but have a plain KEGG ID in !Reaction:Identifiers:kegg.reaction (meaning: the orientation of the KEGG reaction, SBtab 1.1/1.2) instead of ["R01015","orientation-reversed"] (ACN_R01900, CSN_R00351, FUM_R01082, PGK_R01512, PGM_R01518, PYK_R00200, ...). The values refer to the model reactions. The file is kept unchanged as a legacy version.
 !QuantityType	!Reaction	!Reaction:Identifiers:kegg.reaction	state_1_Mean	state_1_Std	state_2_Mean	state_2_Std	state_3_Mean	state_3_Std	state_4_Mean	state_4_Std
 concentration of enzyme	PTS_RPTSsy	RPTSsy	2.3931359e-10	4.3997144e-11	4.9330581e-10	9.0692914e-11	2.9931869e-10	5.5028916e-11	4.3581222e-10	8.0122877e-11
 concentration of enzyme	PGI_R02740	R02740	0.0001144918	2.1049002e-05	0.00024449185	4.4949153e-05	0.00020066421	3.6891563e-05	0.00019525748	3.5897549e-05

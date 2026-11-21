@@ -1,6 +1,7 @@
 !!!SBtab Document='MBresult' DocumentName='MB result' CalculationTime='64.598579 s' Date='2026-11-13' SBtabVersion='1.1'						
 						
 !!SBtab TableID='Reaction' TableType='Reaction'						
+% Note (2026-11-21): this table has plain KEGG reaction IDs (meaning: the orientation of the KEGG reaction, SBtab 1.1/1.2) also for reactions written opposite to the KEGG reaction: 11 of 29 reactions (TIM_R01015, PGK_R01512, PGM_R01518, PYK_R00200, RPI_R01056, TXT_R01641, ...). Data matched to these reactions by KEGG IDs need a conversion (kcat+ <-> kcat-, Keq -> 1/Keq, dG -> -dG). The file is kept unchanged as a legacy version; correct annotations: ["R01015","orientation-reversed"] in a column !ReactionIdentifiers:kegg.reaction (sbtab-toolkit annotate --mode orientations).
 !ID	!ReactionFormula	!Name	!NameForPlots	!Identifiers:kegg.reaction	!IsReversible	!Gene
 PTS_RPTSsy	D_Glucose + Phosphoenolpyruvate <=> Pyruvate + D_Glucose_6_phosphate	PTS_RPTSsy	pts	RPTSsy	True	PTS
 PGI_R02740	D_Glucose_6_phosphate <=> D_Fructose_6_phosphate	PGI_R02740	pgi	R02740	True	PGI

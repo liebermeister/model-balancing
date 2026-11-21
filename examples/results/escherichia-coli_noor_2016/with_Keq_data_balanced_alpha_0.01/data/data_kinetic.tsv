@@ -1,4 +1,5 @@
 !!SBtab SBtabVersion='1.1' TableID='ParameterData' TableType='Quantity' StandardConcentration='1M'											
+% Note (2026-11-21): in this table, 80 of 219 rows refer to model reactions (column !Reaction) that are written opposite to their KEGG reaction, but have a plain KEGG ID in !Reaction:Identifiers:kegg.reaction (meaning: the orientation of the KEGG reaction, SBtab 1.1/1.2) instead of ["R01015","orientation-reversed"] (ACN_R01900, CSN_R00351, FUM_R01082, PGK_R01512, PGM_R01518, PYK_R00200, ...). The values refer to the model reactions. The file is kept unchanged as a legacy version.
 !QuantityType	!Compound	!Reaction	!Unit	!Median	!Mean	!Std	!GeomStd	!Lower	!Upper	!Compound:Identifiers:kegg.compound	!Reaction:Identifiers:kegg.reaction
 catalytic rate constant geometric mean		PTS_RPTSsy	1/s	12.49	13.560068	5.7320446	1.5	NaN	NaN		RPTSsy
 catalytic rate constant geometric mean		PGI_R02740	1/s	177.2	192.38143	81.322522	1.5	NaN	NaN		R02740

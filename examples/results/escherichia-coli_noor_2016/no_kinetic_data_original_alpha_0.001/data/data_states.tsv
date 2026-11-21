@@ -1,6 +1,7 @@
 !!!SBtab Date='2026-11-14' SBtabVersion='1.1'				
 				
 !!SBtab TableName='Metabolic fluxes' TableID='FluxData' TableType='QuantityMatrix' Unit='mM/s'				
+% Note (2026-11-21): in this table, 11 of 29 rows refer to model reactions (column !Reaction) that are written opposite to their KEGG reaction, but have a plain KEGG ID in !Reaction:Identifiers:kegg.reaction (meaning: the orientation of the KEGG reaction, SBtab 1.1/1.2) instead of ["R01015","orientation-reversed"] (ACN_R01900, CSN_R00351, FUM_R01082, PGK_R01512, PGM_R01518, PYK_R00200, ...). The values refer to the model reactions. The file is kept unchanged as a legacy version.
 !QuantityType	!Reaction	!Reaction:Identifiers:kegg.reaction	S_1_Mean	S_1_Std
 rate of reaction	PTS_RPTSsy	RPTSsy	0.609	0.028
 rate of reaction	PGI_R02740	R02740	0.504	0.028
@@ -77,6 +78,7 @@ concentration	Succinate	C00042	0.569
 concentration	Sedoheptulose_7_phosphate	C05382	NaN	
 				
 !!SBtab TableName='Enzyme concentrations' TableID='EnzymeConcentrationData' TableType='QuantityMatrix' Unit='mM'				
+% Note (2026-11-21): in this table, 11 of 29 rows refer to model reactions (column !Reaction) that are written opposite to their KEGG reaction, but have a plain KEGG ID in !Reaction:Identifiers:kegg.reaction (meaning: the orientation of the KEGG reaction, SBtab 1.1/1.2) instead of ["R01015","orientation-reversed"] (ACN_R01900, CSN_R00351, FUM_R01082, PGK_R01512, PGM_R01518, PYK_R00200, ...). The values refer to the model reactions. The file is kept unchanged as a legacy version.
 !QuantityType	!Reaction	!Reaction:Identifiers:kegg.reaction	S_1_Mean	
 concentration of enzyme	PTS_RPTSsy	RPTSsy	0.0052772441	
 concentration of enzyme	PGI_R02740	R02740	0.0044271666	
