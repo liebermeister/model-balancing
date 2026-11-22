@@ -1,9 +1,13 @@
-function mb_options = mb_default_options(flag_artificial)
+function mb_options = mb_default_options(flag_artificial, parameter_prior_file)
 
-% mb_options = mb_default_options(flag_artificial)
+% mb_options = mb_default_options(flag_artificial, parameter_prior_file)
 %
 % flag_artificial (Boolean, default 0) options for model with artificial data
 %                 (currently without effect; kept for compatibility)
+% parameter_prior_file (optional) prior table (SBtab file); default: mb_prior_file (resources/data/data-prior/mb_prior.tsv).
+%                 The file name is stored in mb_options.parameter_prior_file, the table attribute Version (if given)
+%                 in mb_options.parameter_prior_version; results that must be reproducible should name a versioned
+%                 prior file (e.g. mb_prior_2026-11.tsv)
 %
 % Returns matlab struct with default options for model balancing
 %
@@ -142,7 +146,7 @@ function mb_options = mb_default_options(flag_artificial)
 %
 % Note that artificial data are only generated for ecm_score = 'emc4cm'!
 
-eval(default('flag_artificial','0'));
+eval(default('flag_artificial','0','parameter_prior_file','[]'));
 
 
 % ---------------------------------------------------------
@@ -155,9 +159,15 @@ mb_options  = load_config_table(config_file);
 % ----------------------------------------------------------
 % Read prior distributions and bounds from parameter balancing prior file
 
-parameter_prior_file = mb_prior_file;
+if isempty(parameter_prior_file), parameter_prior_file = mb_prior_file; end
 verbose              = 0;
 parameter_prior      = parameter_balancing_prior([],parameter_prior_file,verbose);
+
+% prior table used (stored in the options, and therefore in the result files)
+mb_options.parameter_prior_file = parameter_prior_file;
+prior_attributes = sbtab_table_get_attributes(sbtab_table_load(parameter_prior_file));
+mb_options.parameter_prior_version = '';
+if isfield(prior_attributes,'Version'), mb_options.parameter_prior_version = prior_attributes.Version; end
 
 upper_bound     = cell_string2num(parameter_prior.UpperBound);
 lower_bound     = cell_string2num(parameter_prior.LowerBound);

@@ -1,5 +1,6 @@
 !!SBtab TableID='ParameterData' TableType='Quantity' StandardConcentration='1mM' Document='E. coli central carbon metabolism - unbalanced kinetic data' SBtabVersion='1.1'						
 % Note (2026-11-21): ICD_R00709 product catalytic rate constant 30 1/s removed (it is the BRENDA forward kcat; old BRENDA label swap); see !Comment
+% Note (2026-11-21): misplaced BRENDA kcat values of PDH, ZWF, PGD, TIM removed and TAL moved to the reverse slot (old BRENDA label swap); see !Comment
 !QuantityType	!Reaction	!Compound	!Value	!Unit	!Reaction:Identifiers:kegg.reaction	!Compound:Identifiers:kegg.compound	!Comment
 equilibrium constant	PTS_RPTSsy		57262184	dimensionless	RPTSsy	
 equilibrium constant	PGI_R02740		0.36350845	dimensionless	R02740	
@@ -142,7 +143,7 @@ substrate catalytic rate constant	PTS_RPTSsy		15	1/s	RPTSsy
 substrate catalytic rate constant	PGI_R02740		125.62172	1/s	R02740	
 substrate catalytic rate constant	PFK_R04779		41.75	1/s	R04779	
 substrate catalytic rate constant	ALD_R01070		NaN	1/s	R01070	
-substrate catalytic rate constant	TIM_R01015		4500	1/s	["R01015","orientation-reversed"]	
+substrate catalytic rate constant	TIM_R01015		NaN	1/s	["R01015","orientation-reversed"]		value 4500 removed 2026-11-21: BRENDA value for GAP -> DHAP, i.e. the reverse direction of the model reaction TIM (DHAP -> GAP), wrongly in the forward slot; old BRENDA label swap (Bar-Even 2011)
 substrate catalytic rate constant	GAP_R01061		134	1/s	R01061	
 substrate catalytic rate constant	PGK_R01512		67.158925	1/s	["R01512","orientation-reversed"]	
 substrate catalytic rate constant	PGM_R01518		530	1/s	["R01518","orientation-reversed"]	
@@ -155,7 +156,7 @@ substrate catalytic rate constant	PGD_R01528		27.456347	1/s	R01528
 substrate catalytic rate constant	RPI_R01056		1405.8805	1/s	["R01056","orientation-reversed"]	
 substrate catalytic rate constant	RPE_R01529		1300	1/s	R01529	
 substrate catalytic rate constant	TXT_R01641		45	1/s	["R01641","orientation-reversed"]	
-substrate catalytic rate constant	TAL_R08575		6.44	1/s	R08575	
+substrate catalytic rate constant	TAL_R08575		NaN	1/s	R08575		value 6.44 moved to the product catalytic rate constant 2026-11-21: BRENDA value measured with F6P/E4P (reverse direction of the model reaction); old BRENDA label swap (Bar-Even 2011)
 substrate catalytic rate constant	TXT_R01067		69	1/s	["R01067","orientation-reversed"]	
 substrate catalytic rate constant	FBP_R00762		NaN	1/s	R00762	
 substrate catalytic rate constant	CSN_R00351		40.499408	1/s	["R00351","orientation-reversed"]	
@@ -178,14 +179,14 @@ product catalytic rate constant	PGK_R01512		833	1/s	["R01512","orientation-rever
 product catalytic rate constant	PGM_R01518		26.124843	1/s	["R01518","orientation-reversed"]	
 product catalytic rate constant	PGH_R00658		NaN	1/s	R00658	
 product catalytic rate constant	PYK_R00200		NaN	1/s	["R00200","orientation-reversed"]	
-product catalytic rate constant	PDH_R00209		0.077	1/s	R00209	
-product catalytic rate constant	ZWF_R00835		571	1/s	R00835	
+product catalytic rate constant	PDH_R00209		NaN	1/s	R00209		value 0.077 removed 2026-11-21: BRENDA value for the forward direction (measured with pyruvate), wrongly in the reverse slot; old BRENDA label swap (Bar-Even 2011)
+product catalytic rate constant	ZWF_R00835		NaN	1/s	R00835		value 571 removed 2026-11-21: BRENDA value for the forward direction (measured with G6P), wrongly in the reverse slot; old BRENDA label swap (Bar-Even 2011)
 product catalytic rate constant	GLH_R02035		NaN	1/s	R02035	
-product catalytic rate constant	PGD_R01528		98	1/s	R01528	
+product catalytic rate constant	PGD_R01528		NaN	1/s	R01528		value 98 removed 2026-11-21: BRENDA value for the forward direction (measured with NADP+), wrongly in the reverse slot; old BRENDA label swap (Bar-Even 2011)
 product catalytic rate constant	RPI_R01056		906.06764	1/s	["R01056","orientation-reversed"]	
 product catalytic rate constant	RPE_R01529		182.45258	1/s	R01529	
 product catalytic rate constant	TXT_R01641		NaN	1/s	["R01641","orientation-reversed"]	
-product catalytic rate constant	TAL_R08575		NaN	1/s	R08575	
+product catalytic rate constant	TAL_R08575		6.44	1/s	R08575		value 6.44 moved here from the substrate catalytic rate constant 2026-11-21 (BRENDA value measured with F6P/E4P, reverse direction of the model reaction); old BRENDA label swap (Bar-Even 2011)
 product catalytic rate constant	TXT_R01067		NaN	1/s	["R01067","orientation-reversed"]	
 product catalytic rate constant	FBP_R00762		23.4	1/s	R00762	
 product catalytic rate constant	CSN_R00351		119.32901	1/s	["R00351","orientation-reversed"]	

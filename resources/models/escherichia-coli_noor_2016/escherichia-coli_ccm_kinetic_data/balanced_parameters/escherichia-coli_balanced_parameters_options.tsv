@@ -1,12 +1,13 @@
-!!SBtab SBtabVersion='1.1' TableName='Options for parameter balancing' TableID='OptionsPB' TableType='Config' Method='parameter-balancing'	
-!Option	!Value
-verbose	0
-parameter_prior_file	/home/wolfram/matlab/wolf_packages/model-balancing/matlab/model-balancing/../../resources/data/data-prior/mb_prior.tsv
+!!SBtab TableName='Options for parameter balancing' TableID='OptionsPB' TableType='Config' Method='parameter-balancing' SBtabVersion='1.1'	
+!ID	!Value
+verbose	1
+parameter_prior_file	/home/wolfram/matlab/wolf_packages/model-balancing/resources/models/escherichia-coli_noor_2016/escherichia-coli_ccm_kinetic_data/balanced_parameters/mb_prior_2021-04-17.tsv
 kinetics	cs
 parametrisation	all
 reaction_units	concentration per time
 conc_min	0.001
 conc_max	10
+epsilon	0.0001
 kcat_usage	use
 use_data	1
 use_pseudo_values	1
@@ -24,7 +25,9 @@ use_sbml_ids	0
 use_kegg_ids	1
 complete_std_by_DataGeomStd	1
 use_python_version_defaults	0
+run_variability_analysis	1
 write_log_file	0
+enforce_ranges	0
 flag_check	1
 fix_irreversible_reactions	0
 set_water_conc_to_one	1
@@ -36,5 +39,6 @@ c_fix_strict	0
 test_v_for_being_feasible	1
 fix_Keq_in_sampling	0
 write_all_quantities	no
+standard_concentration	1 mM
 export_posterior_matrices	0
 flag_minimal_output	0

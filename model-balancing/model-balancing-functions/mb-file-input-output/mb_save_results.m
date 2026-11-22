@@ -11,6 +11,12 @@ function mb_save_results(network, data, bounds, optimal, filenames, mb_options, 
 %   .extension_model_state SBtab model - extension for model file
 %   .extension_state_runs  SBtab model - extension for state data file
 %   .options_sbtab         options output file (SBtab) 
+%
+% The model state file (<balanced>_<extension_model_state>.tsv, e.g. balanced_model.tsv) also contains the
+% prior table used (table 'PriorTable', from mb_options.parameter_prior_file) and the options (table
+% 'ConfigureModelBalancing'). Its table 'Parameter' states the prior table in its attributes PriorTable
+% (file name), PriorTableVersion (attribute Version of the prior table) and PriorTableChecksum ('sha256:...',
+% SHA-256 checksum of the bytes of the prior file, computed automatically; see mnt_prior_provenance)
 
 eval(default('true_model','[]','options','struct'));
 
@@ -88,4 +94,25 @@ mb_options_sbtab = options_to_sbtab(mb_options,struct('TableName','Options for c
 
 if length(filenames.options_sbtab)
   sbtab_table_save(mb_options_sbtab,struct('filename',filenames.options_sbtab));
+end
+
+% ----------------------------------------
+% added 2026-11-22: the result document (model state) contains the prior table used ('PriorTable')
+% and the options ('ConfigureModelBalancing'); its table 'Parameter' states the prior table in its
+% attributes PriorTable, PriorTableVersion, PriorTableChecksum (see mnt_prior_provenance)
+
+model_state_file = [filenames.balanced '_' filenames.extension_model_state '.tsv'];
+if exist(model_state_file, 'file') && isfield(mb_options, 'parameter_prior_file') && ~isempty(mb_options.parameter_prior_file)
+  [prior_table, provenance] = mnt_prior_provenance(mb_options.parameter_prior_file);
+  result_document = sbtab_document_load_from_one(model_state_file);
+  if isfield(result_document.tables, 'Parameter')
+    parameter_table = result_document.tables.Parameter;
+    for fn = fieldnames(provenance)'
+      if ~isempty(provenance.(fn{1})), parameter_table = sbtab_table_add_attribute(parameter_table, fn{1}, provenance.(fn{1})); end
+    end
+    result_document.tables.Parameter = parameter_table;   % (sbtab_document_add_table would add the name a second time)
+  end
+  result_document = sbtab_document_add_table(result_document, 'PriorTable', prior_table);
+  result_document = sbtab_document_add_table(result_document, 'ConfigureModelBalancing', mb_options_sbtab);
+  sbtab_document_save_to_one(result_document, model_state_file, 0);
 end

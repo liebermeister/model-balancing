@@ -1,6 +1,6 @@
-function [network, kinetic_data, state_data, conc_min, conc_max] = mb_load_model_and_data(model_file, kinetic_data_file, state_data_files, replace_ids_in_network, match_data_by, constraint_sbtab_file)
+function [network, kinetic_data, state_data, conc_min, conc_max] = mb_load_model_and_data(model_file, kinetic_data_file, state_data_files, replace_ids_in_network, match_data_by, constraint_sbtab_file, parameter_prior_file)
 
-% [network, kinetic_data, state_data, conc_min, conc_max] = mb_load_model_and_data(model_file, kinetic_data_file, state_data_files, replace_ids_in_network, match_data_by, constraint_sbtab_file)
+% [network, kinetic_data, state_data, conc_min, conc_max] = mb_load_model_and_data(model_file, kinetic_data_file, state_data_files, replace_ids_in_network, match_data_by, constraint_sbtab_file, parameter_prior_file)
 %
 % Load model and (kinetic and state) data from (SBML and SBtab) files into matlab data structures
 %   1. load a model structure (from sbml or sbtab file) (possibly including default metabolite levels c_init)
@@ -18,6 +18,7 @@ function [network, kinetic_data, state_data, conc_min, conc_max] = mb_load_model
 %   match_data_by          'KeggId' (default) or 'ModelElementId'
 %   constraint_sbtab_file  (optional) SBtab file with metabolite concentration constraints
 %                          (table 'ConcentrationConstraint', columns 'Min' and 'Max')
+%   parameter_prior_file   (optional) prior table (default: mb_prior_file); use mb_options.parameter_prior_file
 %
 % Output:
 %   network:        model data structure (as in MNT toolbox)
@@ -25,11 +26,12 @@ function [network, kinetic_data, state_data, conc_min, conc_max] = mb_load_model
 %   state_data:     metabolite, enzyme, and flux data
 %   conc_min, conc_max: vectors of concentration bounds (empty if no constraint_sbtab_file is given)
 
-eval(default('kinetic_data_file', '[]', 'state_data_files', '[]', 'replace_ids_in_network','[]','match_data_by','''KeggId''','constraint_sbtab_file','[]'));
+eval(default('kinetic_data_file', '[]', 'state_data_files', '[]', 'replace_ids_in_network','[]','match_data_by','''KeggId''','constraint_sbtab_file','[]','parameter_prior_file','[]'));
+if isempty(parameter_prior_file), parameter_prior_file = mb_prior_file; end
   
 options.use_sbml_ids         = 0;
 options.use_kegg_ids         = 1;
-options.parameter_prior_file = mb_prior_file;
+options.parameter_prior_file = parameter_prior_file;
   
 display(sprintf('Importing model and data from file %s',model_file));
 

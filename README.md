@@ -170,3 +170,7 @@ Citation information is also provided in the file `CITATION.cff`.
   metabolic states*, Metabolites 11(11):749, [doi:10.3390/metabo11110749](https://doi.org/10.3390/metabo11110749)
   (preprint: [bioRxiv doi:10.1101/2019.12.23.887166](https://www.biorxiv.org/content/10.1101/2019.12.23.887166v2))
 - Website: [www.metabolic-economics.de/model-balancing/](https://www.metabolic-economics.de/model-balancing/index.html)
+
+## Which prior table was used (provenance)
+
+The prior table is set by `mb_default_options(flag_artificial, parameter_prior_file)` (default: `resources/data/data-prior/mb_prior.tsv`, a link to the current version; versions: see `resources/data/data-prior/README.md`) and stored in `mb_options.parameter_prior_file` and `mb_options.parameter_prior_version`. The result file `balanced_model.tsv` contains a copy of the prior table (table `PriorTable`) and the options (table `ConfigureModelBalancing`); its table `Parameter` states the prior table in the attributes `PriorTable` (file name), `PriorTableVersion` and `PriorTableChecksum` (`sha256:...`, the SHA-256 checksum of the bytes of the prior file, computed automatically when the file is written; check by hand with `sha256sum <prior file>`).
