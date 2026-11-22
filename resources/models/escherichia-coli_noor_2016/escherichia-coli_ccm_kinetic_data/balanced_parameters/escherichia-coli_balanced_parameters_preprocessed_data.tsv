@@ -211,7 +211,7 @@ substrate catalytic rate constant		PTS_RPTSsy	1/s	15	15.251392	2.8039264	1.2	0.1
 substrate catalytic rate constant		PGI_R02740	1/s	125.62172	127.72707	23.482271	1.2	0.1	10000000		R02740
 substrate catalytic rate constant		PFK_R04779	1/s	41.75	42.449708	7.8042619	1.2	0.1	10000000		R04779
 substrate catalytic rate constant		ALD_R01070	1/s	NaN	NaN	NaN	1.2	0.1	10000000		R01070
-substrate catalytic rate constant		TIM_R01015	1/s	NaN	NaN	NaN	1.2	0.1	10000000		["R01015","orientation-reversed"]
+substrate catalytic rate constant		TIM_R01015	1/s	150	152.51392	28.039264	1.2	0.1	10000000		["R01015","orientation-reversed"]
 substrate catalytic rate constant		GAP_R01061	1/s	134	136.24577	25.048409	1.2	0.1	10000000		R01061
 substrate catalytic rate constant		PGK_R01512	1/s	67.158925	68.284473	12.553912	1.2	0.1	10000000		["R01512","orientation-reversed"]
 substrate catalytic rate constant		PGM_R01518	1/s	530	538.88252	99.072067	1.2	0.1	10000000		["R01518","orientation-reversed"]
@@ -241,7 +241,7 @@ product catalytic rate constant		PTS_RPTSsy	1/s	NaN	NaN	NaN	1.2	0.05	10000000		R
 product catalytic rate constant		PGI_R02740	1/s	NaN	NaN	NaN	1.2	0.05	10000000		R02740
 product catalytic rate constant		PFK_R04779	1/s	NaN	NaN	NaN	1.2	0.05	10000000		R04779
 product catalytic rate constant		ALD_R01070	1/s	NaN	NaN	NaN	1.2	0.05	10000000		R01070
-product catalytic rate constant		TIM_R01015	1/s	1060.6602	1078.4363	198.26754	1.2	0.05	10000000		["R01015","orientation-reversed"]
+product catalytic rate constant		TIM_R01015	1/s	1500	1525.1392	280.39264	1.2	0.05	10000000		["R01015","orientation-reversed"]
 product catalytic rate constant		GAP_R01061	1/s	221	224.70384	41.311183	1.2	0.05	10000000		R01061
 product catalytic rate constant		PGK_R01512	1/s	833	846.96063	155.71138	1.2	0.05	10000000		["R01512","orientation-reversed"]
 product catalytic rate constant		PGM_R01518	1/s	26.124843	26.562681	4.8834758	1.2	0.05	10000000		["R01518","orientation-reversed"]

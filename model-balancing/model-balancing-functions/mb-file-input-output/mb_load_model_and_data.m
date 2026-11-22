@@ -77,16 +77,6 @@ if length(state_data_files),
   end
 end
 
-% project fluxes or complete missing fluxes by projections
-% (the flux signs used in the projection are the signs of the mean over all states, see mb_project_fluxes)
-
-if find(isnan(state_data.flux_data.Mean)),
-  display('- (mb_load_model_and_data.m): projecting fluxes to complete missing values');
-  flag_project_fluxes = 'missing'; % 'all', 'missing', 'none'
-  [state_data.flux_data.Mean, state_data.flux_data.Std] = mb_project_fluxes(state_data.flux_data.Mean,state_data.flux_data.Std,network,flag_project_fluxes);
-end
-
-
 % concentration bounds
 conc_min = [];
 conc_max = [];
@@ -97,4 +87,21 @@ if length(constraint_sbtab_file),
   conc_max  = sbtab_table_get_values_by_id(constraint_sbtab.tables.ConcentrationConstraint,{'Compound','Compound:SBML:species:id'},network.metabolites,'Max');
   f = sbtab_table_concentration_factor(constraint_sbtab.tables.ConcentrationConstraint, 'table ConcentrationConstraint');
   conc_min = f * conc_min; conc_max = f * conc_max; % in mM
+end
+
+% project fluxes or complete missing fluxes by projections
+% (the flux signs used in the projection are the signs of the mean over all states, see mb_project_fluxes)
+% changed 2026-11-22 (moved after the concentration bounds): fluxes must not run against driving forces known
+% from the Keq data, the metabolite data (mM) and the concentration bounds (options of project_fluxes)
+
+if find(isnan(state_data.flux_data.Mean)),
+  display('- (mb_load_model_and_data.m): projecting fluxes to complete missing values');
+  flag_project_fluxes = 'missing'; % 'all', 'missing', 'none'
+  project_pars = struct;
+  if length(kinetic_data) && isfield(kinetic_data, 'Keq'), project_pars.keq = kinetic_data.Keq.median; end
+  if isfield(state_data, 'metabolite_data') && strcmp(state_data.metabolite_data.Unit, 'mM')
+    project_pars.c_data = state_data.metabolite_data.Mean;
+  end
+  if length(conc_min), project_pars.c_min = conc_min; project_pars.c_max = conc_max; end
+  [state_data.flux_data.Mean, state_data.flux_data.Std] = mb_project_fluxes(state_data.flux_data.Mean,state_data.flux_data.Std,network,flag_project_fluxes,project_pars);
 end

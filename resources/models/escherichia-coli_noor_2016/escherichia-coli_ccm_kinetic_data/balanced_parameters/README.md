@@ -25,3 +25,10 @@ Only the TIM values changed (kcat+ 27.7 -> 113.8 1/s, kcat- 252 -> 1055 1/s); al
 Previous files: `INCORRECT-OLD-VERSIONS/*_INCORRECT-OLD-VERSION_2026-11-22b.*` (and `*_2026-11-22.*`, the 2021 version).
 The model balancing results in `~/matlab/projects/model_balancing/results/` (recomputed 2026-11-22) were made with the
 previous set and the previous kinetic data.
+
+## Recomputed a third time 2026-11-22 (TIM: E. coli values)
+
+The TIM kcat values of the kinetic data were replaced by E. coli literature values (product kcat GAP -> DHAP
+4500 -> 9000 1/s; substrate kcat DHAP -> GAP 150 1/s; second product kcat 250 1/s unchanged; see
+`~/models/biological-data/kinetic-data/literature-values/README.md`). Only TIM changed (kcat+ 113.8 -> 151.9 1/s,
+kcat- 1055 -> 1469 1/s; all other values within 1.5%). Previous files: `INCORRECT-OLD-VERSIONS/*_2026-11-22c.*`.

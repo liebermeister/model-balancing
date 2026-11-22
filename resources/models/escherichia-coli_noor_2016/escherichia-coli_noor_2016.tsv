@@ -79,6 +79,8 @@ Succinate	Succinate	C00042	False	Succinate
 Sedoheptulose_7_phosphate	Sedoheptulose 7-phosphate	C05382	False	Sedoheptulose 7-phosphate		
 						
 !!SBtab TableID='Parameter' TableName='ID' TableType='Quantity' StandardConcentration='1mM'						
+% Note (2026-11-22): model file (one row per parameter): TIM_R01015 product kcat = 1500 1/s, the geometric mean of the two data values 250 1/s (source unknown) and 9000 1/s (E. coli GAP -> DHAP, Alvarez et al. 1998); both values are in the kinetic data file; see ~/models/biological-data/kinetic-data/literature-values/README.md
+% Note (2026-11-22, later): TIM_R01015 kcat values replaced by E. coli literature values: product kcat (GAP -> DHAP) 4500 -> 9000 1/s (Alvarez et al. 1998; 4500 was a BRENDA value of another organism), substrate kcat (DHAP -> GAP) 150 1/s added (Davidi et al. 2016, citing Wierenga et al. 2010); the second product kcat 250 1/s stays. See ~/models/biological-data/kinetic-data/literature-values/README.md
 % Note (2026-11-22): kcat corrections as in model-balancing escherichia-coli_noor_2016_kinetic_data_modified.tsv (old BRENDA label swap): product kcat of ICD (30), PDH (0.077), ZWF (571), PGD (98) removed (forward values); TAL substrate kcat 6.44 moved to the product kcat; TIM substrate kcat 4500 (measured GAP -> DHAP) moved to a second product kcat row besides 250. See ~/models/biological-data/kinetic-data/literature-values/README.md (TIM)
 
 !QuantityType	!Reaction	!Compound	!Value	!Unit	!Reaction:Identifiers:kegg.reaction	!Compound:Identifiers:kegg.compound
@@ -116,7 +118,7 @@ catalytic rate constant geometric mean	PTS_RPTSsy		NaN	1/s	RPTSsy
 catalytic rate constant geometric mean	PGI_R02740		NaN	1/s	R02740	
 catalytic rate constant geometric mean	PFK_R04779		NaN	1/s	R04779	
 catalytic rate constant geometric mean	ALD_R01070		NaN	1/s	R01070	
-catalytic rate constant geometric mean	TIM_R01015		1060.6602	1/s	["R01015","orientation-reversed"]	
+catalytic rate constant geometric mean	TIM_R01015		474.34	1/s	["R01015","orientation-reversed"]	
 catalytic rate constant geometric mean	GAP_R01061		172.08719	1/s	R01061	
 catalytic rate constant geometric mean	PGK_R01512		236.52354	1/s	["R01512","orientation-reversed"]	
 catalytic rate constant geometric mean	PGM_R01518		117.66974	1/s	["R01518","orientation-reversed"]	
@@ -253,7 +255,7 @@ substrate catalytic rate constant	PTS_RPTSsy		15	1/s	RPTSsy
 substrate catalytic rate constant	PGI_R02740		125.62172	1/s	R02740	
 substrate catalytic rate constant	PFK_R04779		41.75	1/s	R04779	
 substrate catalytic rate constant	ALD_R01070		NaN	1/s	R01070	
-substrate catalytic rate constant	TIM_R01015		NaN	1/s	["R01015","orientation-reversed"]	
+substrate catalytic rate constant	TIM_R01015		150	1/s	["R01015","orientation-reversed"]	
 substrate catalytic rate constant	GAP_R01061		134	1/s	R01061	
 substrate catalytic rate constant	PGK_R01512		67.158925	1/s	["R01512","orientation-reversed"]	
 substrate catalytic rate constant	PGM_R01518		530	1/s	["R01518","orientation-reversed"]	
@@ -283,8 +285,7 @@ product catalytic rate constant	PTS_RPTSsy		NaN	1/s	RPTSsy
 product catalytic rate constant	PGI_R02740		NaN	1/s	R02740	
 product catalytic rate constant	PFK_R04779		NaN	1/s	R04779	
 product catalytic rate constant	ALD_R01070		NaN	1/s	R01070	
-product catalytic rate constant	TIM_R01015		250	1/s	["R01015","orientation-reversed"]	
-product catalytic rate constant	TIM_R01015		4500	1/s	["R01015","orientation-reversed"]	
+product catalytic rate constant	TIM_R01015		1500	1/s	["R01015","orientation-reversed"]	
 product catalytic rate constant	GAP_R01061		221	1/s	R01061	
 product catalytic rate constant	PGK_R01512		833	1/s	["R01512","orientation-reversed"]	
 product catalytic rate constant	PGM_R01518		26.124843	1/s	["R01518","orientation-reversed"]	

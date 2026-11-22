@@ -1,4 +1,5 @@
 !!SBtab TableID='ParameterData' TableType='Quantity' StandardConcentration='1mM' Document='E. coli central carbon metabolism - unbalanced kinetic data' SBtabVersion='1.1'						
+% Note (2026-11-22, later): TIM_R01015 kcat values replaced by E. coli literature values: product kcat (GAP -> DHAP) 4500 -> 9000 1/s (Alvarez et al. 1998; 4500 was a BRENDA value of another organism), substrate kcat (DHAP -> GAP) 150 1/s added (Davidi et al. 2016, citing Wierenga et al. 2010); the second product kcat 250 1/s stays. See ~/models/biological-data/kinetic-data/literature-values/README.md
 % Note (2026-11-21): ICD_R00709 product catalytic rate constant 30 1/s removed (it is the BRENDA forward kcat; old BRENDA label swap); see !Comment
 % Note (2026-11-21): misplaced BRENDA kcat values of PDH, ZWF, PGD, TIM removed and TAL moved to the reverse slot (old BRENDA label swap); see !Comment
 % Note (2026-11-22): TIM_R01015 product catalytic rate constant 4500 1/s added as a second value (BRENDA kcat for GAP -> DHAP); see !Comment and ~/models/biological-data/kinetic-data/literature-values/README.md
@@ -144,7 +145,7 @@ substrate catalytic rate constant	PTS_RPTSsy		15	1/s	RPTSsy
 substrate catalytic rate constant	PGI_R02740		125.62172	1/s	R02740	
 substrate catalytic rate constant	PFK_R04779		41.75	1/s	R04779	
 substrate catalytic rate constant	ALD_R01070		NaN	1/s	R01070	
-substrate catalytic rate constant	TIM_R01015		NaN	1/s	["R01015","orientation-reversed"]		value 4500 removed 2026-11-21: BRENDA value for GAP -> DHAP, i.e. the reverse direction of the model reaction TIM (DHAP -> GAP), wrongly in the forward slot; old BRENDA label swap (Bar-Even 2011)
+substrate catalytic rate constant	TIM_R01015		150	1/s	["R01015","orientation-reversed"]		E. coli kcat DHAP -> GAP: Davidi et al. 2016 (citing Wierenga et al. 2010); added 2026-11-22; see ~/models/biological-data/kinetic-data/literature-values/README.md
 substrate catalytic rate constant	GAP_R01061		134	1/s	R01061	
 substrate catalytic rate constant	PGK_R01512		67.158925	1/s	["R01512","orientation-reversed"]	
 substrate catalytic rate constant	PGM_R01518		530	1/s	["R01518","orientation-reversed"]	
@@ -175,7 +176,7 @@ product catalytic rate constant	PGI_R02740		NaN	1/s	R02740
 product catalytic rate constant	PFK_R04779		NaN	1/s	R04779	
 product catalytic rate constant	ALD_R01070		NaN	1/s	R01070	
 product catalytic rate constant	TIM_R01015		250	1/s	["R01015","orientation-reversed"]	
-product catalytic rate constant	TIM_R01015		4500	1/s	["R01015","orientation-reversed"]		added 2026-11-22: BRENDA kcat for GAP -> DHAP (reverse direction of the model reaction TIM), the value removed from the forward slot on 2026-11-21; second value besides 250 (repeated values are combined by their geometric mean, 1061 1/s, in mnt kinetic_data_load since 2026-11-22; before: arithmetic mean, 2375 1/s). Central value and references: ~/models/biological-data/kinetic-data/literature-values/. Supported by chicken muscle TIM (Putman et al. 1972, Biochem J 129:301): kcat 4270 1/s (GAP -> DHAP), 432 1/s (DHAP -> GAP)
+product catalytic rate constant	TIM_R01015		9000	1/s	["R01015","orientation-reversed"]		E. coli kcat GAP -> DHAP (reverse direction of the model reaction): Alvarez et al. 1998 (via Davidi 2016, Flamholz 2013); replaced the BRENDA value 4500 1/s (another organism) on 2026-11-22; see ~/models/biological-data/kinetic-data/literature-values/README.md
 product catalytic rate constant	GAP_R01061		221	1/s	R01061	
 product catalytic rate constant	PGK_R01512		833	1/s	["R01512","orientation-reversed"]	
 product catalytic rate constant	PGM_R01518		26.124843	1/s	["R01518","orientation-reversed"]	
