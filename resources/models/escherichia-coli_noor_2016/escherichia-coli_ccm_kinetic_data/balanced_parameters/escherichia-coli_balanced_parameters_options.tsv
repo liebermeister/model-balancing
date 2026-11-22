@@ -28,6 +28,7 @@ use_python_version_defaults	0
 run_variability_analysis	1
 write_log_file	0
 enforce_ranges	0
+repeated_values_mean	geometric
 flag_check	1
 fix_irreversible_reactions	0
 set_water_conc_to_one	1

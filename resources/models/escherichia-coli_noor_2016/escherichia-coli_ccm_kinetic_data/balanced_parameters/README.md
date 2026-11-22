@@ -15,3 +15,13 @@ removed, TAL moved to the reverse direction). The prior table is the one with wh
 2021-04-17 (`mb_prior_2021-04-17.tsv`, link in this folder; the default prior of the model balancing package has changed since).
 Changes are mostly in these six reactions (e.g. TIM kcat+ 1604 -> 28 1/s, PDH kcat- 0.08 -> 9.4 1/s, ZWF kcat- 334 -> 14 1/s).
 The values in the article are the old ones. Old files: `INCORRECT-OLD-VERSIONS/`.
+
+## Recomputed again 2026-11-22 (TIM, geometric mean)
+
+Recomputed after two further changes: the TIM reverse kcat (GAP -> DHAP) 4500 1/s was added to the kinetic data as a
+second value besides 250 1/s (see `~/models/biological-data/kinetic-data/literature-values/README.md`), and mnt
+`kinetic_data_load` now combines repeated data values by their geometric mean (here: 1061 1/s for the TIM reverse kcat).
+Only the TIM values changed (kcat+ 27.7 -> 113.8 1/s, kcat- 252 -> 1055 1/s); all other values are unchanged.
+Previous files: `INCORRECT-OLD-VERSIONS/*_INCORRECT-OLD-VERSION_2026-11-22b.*` (and `*_2026-11-22.*`, the 2021 version).
+The model balancing results in `~/matlab/projects/model_balancing/results/` (recomputed 2026-11-22) were made with the
+previous set and the previous kinetic data.
