@@ -1,0 +1,7 @@
+!!!SBtab Document='Provenance' SBtabVersion='1.1'
+!!SBtab TableID='Provenance' TableType='Provenance' TableName='Provenance of the files in this folder' Convention='sbtab-toolkit provenance'
+!File	!Kind	!MadeBy	!Inputs	!Source	!Date	!Comment
+fluxes_eco_Chen_2010_aerobic.tsv	manual		[enzyme-cost-minimization]/resources/data/data-flux/fluxes_eco_Chen_2010_aerobic.tsv	Chen X, Alonso AP, Allen DK, Reed JL, Shachar-Hill Y (2011) Metab Eng 13:38-48 (Fig. 1; cited as Chen et al. 2010 in the files), aerobic growth on glucose	2026-11-21	values unchanged; written in the reaction orientations of the E. coli Noor 2016 model (PPC negative); 2026-11-06 SBtabVersion added, 2026-11-21 orientation annotations ["R..","orientation-reversed"]; unit mmol/gDW/h (converted to mM/s with factor 0.07 in mb_e_coli_noor_2016_model_and_data.m)
+concentration_eco_glucose.tsv	copy		[enzyme-cost-minimization]/resources/data/data-metabolite/concentration_eco_glucose.tsv	literature values (references in column !Reference)	2026-11-01	identical to the input
+enzyme_data.tsv	manual		~/matlab/projects/enzyme_cost_minimization/example_ecoli/data-elad/enzyme_data.tsv	enzyme concentrations of the E. coli ECM example (from E. Noor, e-mail of 2016-03-11); original data source not documented	2026-11-21	values unchanged; 2026-11-06 SBtabVersion added, 2026-11-21 orientation annotations
+*.md	manual					documentation

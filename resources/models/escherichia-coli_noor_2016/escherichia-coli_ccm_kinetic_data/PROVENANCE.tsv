@@ -1,0 +1,5 @@
+!!!SBtab Document='Provenance' SBtabVersion='1.1'
+!!SBtab TableID='Provenance' TableType='Provenance' TableName='Provenance of the files in this folder' Convention='sbtab-toolkit provenance'
+!File	!Kind	!MadeBy	!Inputs	!Source	!Date	!Comment
+escherichia-coli_noor_2016_kinetic_data_modified.tsv	manual		[stm]/resources/models-article/Escherichia_coli_ccm/original_model/e_coli_noor_2016_kinetic_data_modified.tsv	unbalanced kinetic data of Noor et al. (2016) with modified aconitase kcat values and PTS KM (see the STM file's README)	2026-11-22	identical to the STM file until 2026-11-14; 2026-11-21: misplaced BRENDA kcat values of ICD, PDH, ZWF, PGD, TIM removed, TAL moved to the reverse slot (old BRENDA label swap); 2026-11-22: TIM kcat values of E. coli (product kcat 250 and 9000 1/s, substrate kcat 150 1/s; ~/models/biological-data/kinetic-data/literature-values/README.md); notes at the top of the file and in !Comment
+*.md	manual					documentation

@@ -1,0 +1,7 @@
+!!!SBtab Document='Provenance' SBtabVersion='1.1'
+!!SBtab TableID='Provenance' TableType='Provenance' TableName='Provenance of the files in this folder' Convention='sbtab-toolkit provenance'
+!File	!Kind	!MadeBy	!Inputs	!Source	!Date	!Comment
+escherichia-coli_balanced_parameters.tsv; escherichia-coli_balanced_parameters_options.tsv; escherichia-coli_balanced_parameters_preprocessed_data.tsv; escherichia-coli_balanced_parameters_fig_*.pdf	generated	~/matlab/projects/model_balancing/models/e_coli_noor_2016/mb_e_coli_balance_parameters.m	../../escherichia-coli_noor_2016.tsv; ../escherichia-coli_noor_2016_kinetic_data_modified.tsv; mb_prior_2021-04-17.tsv		2026-11-22	parameter balancing of the kinetic data (third recomputation of 2026-11-22, TIM E. coli values); see README.md
+mb_prior_2021-04-17.tsv	copy		[model-balancing]/resources/data/data-prior/mb_prior_2021-04-17.tsv		2026-11-22	prior table with which the set was first made on 2021-04-17 (link or copy; see README.md)
+INCORRECT-OLD-VERSIONS/*	archived				2026-11-22	earlier versions of the balanced set (see README.md)
+*.md	manual					documentation

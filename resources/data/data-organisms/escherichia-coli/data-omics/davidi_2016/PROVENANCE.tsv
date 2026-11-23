@@ -1,0 +1,7 @@
+!!!SBtab Document='Provenance' SBtabVersion='1.1'
+!!SBtab TableID='Provenance' TableType='Provenance' TableName='Provenance of the files in this folder' Convention='sbtab-toolkit provenance'
+!File	!Kind	!MadeBy	!Inputs	!Source	!Date	!Comment
+Davidi_2016_flux_mmolgCDW_s_KEGG_IDs.tsv; Davidi_2016_protein_abundance_mmolgCDW_KEGG_IDs.tsv	manual		OLD/*	collection of E. coli multi-omics data mapped to iJO1366 (BiGG IDs), based on Davidi et al. (2016), PNAS 113:3401-3406	2026-11-22	KEGG IDs added to the files in OLD; 2026-11-22: row PGK_reverse annotated as ["R01512","orientation-reversed"] (note in line 2 of the flux file)
+Davidi_2016_metabolite_concentrations_uM.tsv	original			Davidi et al. (2016), PNAS 113:3401-3406 (collection of E. coli multi-omics data)		metabolite concentrations (uM)
+OLD/*	archived					older versions of the flux and protein files (without KEGG IDs)
+*.md	manual					documentation

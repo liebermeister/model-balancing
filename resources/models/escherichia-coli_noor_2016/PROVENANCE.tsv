@@ -1,0 +1,12 @@
+!!!SBtab Document='Provenance' SBtabVersion='1.1'
+!!SBtab TableID='Provenance' TableType='Provenance' TableName='Provenance of the files in this folder' Convention='sbtab-toolkit provenance'
+!File	!Kind	!MadeBy	!Inputs	!Source	!Date	!Comment
+escherichia-coli_noor_2016.tsv	manual			network and kinetic data of Noor et al. (2016), from the parameter balancing models of the Metabolic Network Toolbox (mnt_parameter_balancing/models)	2026-11-22	oxaloacetate set to internal; first version in this repository 2019-07-09 (git); 2026-11-22: one row per parameter again, TIM product kcat 1500 1/s = geometric mean of the data values 250 and 9000 1/s (two rows had broken sbtab_to_network); see README.md, section Provenance
+escherichia-coli_noor_2016.xml	original			enzyme cost minimization example model for E. coli (original file name ecoli_ccm_ProteinComposition_Network.xml)	2019-07-09	network structure (SBML); the boundaryCondition flags (external metabolites) in this file are wrong (see README.md)
+escherichia-coli_noor_2016_ConcentrationConstraint.tsv	manual				2021-04-15	metabolite concentration bounds; origin not documented (first version 2021-04-15, git)
+escherichia-coli_noor_2016_Position.tsv	manual				2021-04-10	layout for network graphics; origin not documented (first version 2021-04-10, git); position columns renamed 2026-11-20 (SBtab 1.1/1.2)
+escherichia-coli_ccm_state_data_COPY_FOR_INFO.tsv	copy		~/matlab/projects/model_balancing/results/e_coli_noor_2016_INCORRECT-OLD-VERSION_2026-11-22		2021-04-05	state data used in the model balancing runs of 2021 (results folder e_coli_noor_2016, run no_kinetic_data_balanced; that folder is now e_coli_noor_2016_INCORRECT-OLD-VERSION_2026-11-22); for information only
+escherichia-coli_example_reference_state.mat	generated	matlab/mb_escherichia_coli_c_init.m	escherichia-coli_noor_2016.tsv; ~/matlab/wolf_packages/enzyme-cost-minimization/resources/models/escherichia-coli_noor_2016/escherichia-coli_noor_2016_ECM_Model.tsv; ~/matlab/wolf_packages/enzyme-cost-minimization/resources/models/escherichia-coli_noor_2016/escherichia-coli_noor_2016_ECM_ValidationData.tsv		2026-11-13	reference state (c, u, v, Keq) by enzyme cost minimization; used only for the test model with artificial data
+mat-files/*	copy		https://github.com/liebermeister/enzyme-cost-minimization	E. coli example of the enzyme cost minimization toolbox (folder matlab/example_ecoli/data/data-matlab)	2026-11-01	see mat-files/README
+matlab/*	manual					script that computes the reference state
+*.md; */README*; */*.md	manual					documentation
