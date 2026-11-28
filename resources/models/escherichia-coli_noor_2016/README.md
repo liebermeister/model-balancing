@@ -60,6 +60,6 @@ For running model balancing on this example, please see the demo scripts
   geometric mean, 1500 1/s. The balanced parameter set (`balanced_parameters/`) was recomputed after these changes
   (see its README).
 * File-by-file provenance: `PROVENANCE.tsv` in this folder and its subfolders (check with
-  `sbtab-toolkit provenance check`).
+  `modeling-toolkit provenance check`).
 * `escherichia-coli_example_reference_state.mat`: recomputed on 2026-11-13 from the repaired ECM model.
 * Full history of all versions: the README of the model collection folder `escherichia-coli-noor-2016` (local model collection of the author).

@@ -19,7 +19,7 @@ kcat-, Keq -> 1/Keq, dG -> -dG). In addition, results computed before 2026-11-21
 (`kinetic_constants_brenda*.tsv`, whose kcat labels were swapped until 2026-11-21) may contain forward and reverse kcat
 values in the wrong places; see `~/models/biological-data/kinetic-data/README.md`.
 
-**Current versions.** The active model files were updated on 2026-11-21 (`sbtab-toolkit annotate --mode orientations`);
+**Current versions.** The active model files were updated on 2026-11-21 (`modeling-toolkit annotate --mode orientations`);
 the Matlab function `kinetic_data_load` (Metabolic Network Toolbox) now converts data matched by KEGG IDs to the
 orientation of the model reactions, using `mnt_reaction_kegg_orientation`. Log of the changes:
 `~/projekte/sbtab/Claude/inventory/fix_2026-11-21/`.
