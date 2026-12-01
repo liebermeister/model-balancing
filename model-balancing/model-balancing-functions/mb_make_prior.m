@@ -73,3 +73,13 @@ prior.V.mean = zeros(nr, ns);
 prior.X.std  = log(mb_options.metabolic_prior_c_geom_std) * ones(size(prior.X.mean));
 prior.lnE.std = log(mb_options.metabolic_prior_e_geom_std) * ones(size(prior.lnE.mean));
 prior.V.std  = 1 * ones(size(prior.V.mean)); % not used
+
+% Non-enzymatic reactions (diffusion, spontaneous and pseudo reactions; network.reaction_is_non_enzymatic, read
+% from the Boolean column !IsNonEnzymatic of the SBtab Reaction table, see network_non_enzymatic_reactions):
+% their "enzyme level" is a formal variable (the rate is kcat * e times the efficiency factors), so the enzyme
+% prior is made uninformative (std of ln e: 10, wider than the range allowed by the bounds of e); enzyme data of
+% these reactions are ignored (mb_load_and_convert_model_and_data). Since 2026-12-01.
+[~, is_non_enzymatic] = network_non_enzymatic_reactions(network);
+if any(is_non_enzymatic)
+  prior.lnE.std(is_non_enzymatic, :) = 10;
+end

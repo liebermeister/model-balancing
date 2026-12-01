@@ -58,6 +58,14 @@ c_init = ones(nm,1);
 
 [data, q_info] = state_data_to_data(kinetic_data, state_data, mb_options, network);
 
+% non-enzymatic reactions (column !IsNonEnzymatic of the Reaction table): enzyme data are ignored (see mb_make_prior)
+[~, is_non_enzymatic] = network_non_enzymatic_reactions(network);
+has_data = is_non_enzymatic & any(isfinite(data.lnE.mean), 2);
+if any(has_data)
+  warning('Enzyme data of non-enzymatic reactions are ignored: %s', strjoin(network.actions(has_data)', ', '));
+end
+data.lnE.mean(is_non_enzymatic, :) = nan;
+
 
 % --------------------------------------------------------------
 % concentration bound vectors
