@@ -13,7 +13,7 @@
 run	my_run	Name of the estimation scenario (freely chosen)
 kinetic_data_set	original	Name of the kinetic data set (freely chosen)
 ecm_score	emc4cm	ECM score function (see 'help ecm_scores')
-initial_values_variant	polytope center	Initial values: 'polytope center', 'preposterior_mode', 'flat_objective', 'random', 'true_values', 'given_values', 'average_sample'
+initial_values_variant	preposterior_mode	Initial values: 'polytope center', 'preposterior_mode', 'flat_objective', 'random', 'true_values', 'given_values', 'average_sample'
 enzyme_score_type	interpolated	Enzyme score: 'quadratic' (alpha=1), 'monotonic' (alpha=0; only this guarantees convexity), 'interpolated'
 enzyme_score_alpha	0.5	Stringency parameter alpha (for enzyme_score_type='interpolated')
 beta_ln_c_over_km	0	Weight beta of the penalty on sum ln(c/KM)

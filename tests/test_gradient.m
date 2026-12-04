@@ -32,6 +32,7 @@ for im = 1:length(test_models)
 
     % a feasible point that is not an optimum: the polytope center
     o_start = o; o_start.enzyme_score_alpha = 0.5;
+    o_start.initial_values_variant = 'polytope center';   % (not the default since 2026-12-03)
     [~,~,init] = mb_estimation(network,q_info,bounds,data,prior,pre,pp,V,o_start);
     [nm,ns] = size(init.X);
     y = mb_qX_to_y(init.q,init.X,nm,ns);

@@ -166,6 +166,10 @@ switch mb_options.initial_values_variant,
     if ~isfield(mb_options,'init'), 
       error('missing options field "mb_options.init", required by "mb_options.initial_values_variant=given_values"'); 
     end
+  case 'separate_states';
+    display(sprintf('Using combined results of model balancing for the single metabolic states as the initial point'));
+    [mb_options.init, mb_options.separate_states_info] = mb_separate_states_init(network, q_info, bounds, data, prior, mb_options);
+
   case 'average_sample';
     display(sprintf('Using model-balancing random data as the initial point'));
 

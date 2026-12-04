@@ -13,10 +13,11 @@ function [optimal, gradient_V, init, time] = mb_estimation(network, q_info, boun
 % 
 % choice of initial values depends on mb_options.initial_values_variant
 % (see mb_default_options):
-%  'polytope center' (default)
+%  'polytope center'
 %  'flat_objective'
 %  'average_sample' (initial values in mb_options.init, computed in model_balancing)
-%  'preposterior_mode'
+%  'preposterior_mode' (default since 2026-12-03; set in model-balancing_Config.tsv)
+%  'separate_states' (initial values in mb_options.init, computed in model_balancing by mb_separate_states_init)
 %  'random', 'true_values', 'given_values' (initial values in mb_options.init)
 
 % --------------------------------------------------------------
@@ -177,6 +178,20 @@ switch mb_options.initial_values_variant,
   case 'preposterior_mode',
     y_init = preposterior_mode(y_preposterior_mean, y_preposterior_prec, y_ineq_bounds_A, y_ineq_bounds_b, y_bound_min, y_bound_max, epsilon);
     [init.q, init.X] = mb_y_to_qX(y_init, nm, ns);
+
+  case 'separate_states',
+    % combined results of model balancing runs for the single metabolic states (mb_separate_states_init,
+    % called in model_balancing); if the point violates constraints, it is projected onto the feasible
+    % region (closest point in the metric of the preposterior precision) and moved slightly inwards
+    init   = mb_options.init;
+    y_init = mb_qX_to_y(init.q, init.X, nm,ns);
+    if any(y_init <= y_bound_min) || any(y_init >= y_bound_max) || any(y_ineq_bounds_A * y_init >= y_ineq_bounds_b - epsilon),
+      if mb_options.verbose,
+        display('Combined result of the single-state runs violates constraints; projecting it onto the feasible region');
+      end
+      y_init = preposterior_mode(y_init, y_preposterior_prec, y_ineq_bounds_A, y_ineq_bounds_b, y_bound_min, y_bound_max, epsilon);
+      [init.q, init.X] = mb_y_to_qX(y_init, nm, ns);
+    end
 
   otherwise,
     error('Unknown initial value variant: %s', mb_options.initial_values_variant);
